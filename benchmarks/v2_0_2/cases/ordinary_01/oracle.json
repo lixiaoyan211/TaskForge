@@ -1,0 +1,128 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.2",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "region",
+        "product_id",
+        "total_sales"
+      ],
+      "date_columns": [],
+      "date_storage_types": {},
+      "decimal_places": {},
+      "name": "merged.xlsx",
+      "row_count": 8,
+      "rows": [
+        {
+          "product_id": "P00",
+          "region": "East",
+          "total_sales": 6343
+        },
+        {
+          "product_id": "P04",
+          "region": "East",
+          "total_sales": 6031
+        },
+        {
+          "product_id": "P02",
+          "region": "North",
+          "total_sales": 6199.5
+        },
+        {
+          "product_id": "P06",
+          "region": "North",
+          "total_sales": 6390.5
+        },
+        {
+          "product_id": "P03",
+          "region": "South",
+          "total_sales": 6630.75
+        },
+        {
+          "product_id": "P07",
+          "region": "South",
+          "total_sales": 6318.75
+        },
+        {
+          "product_id": "P01",
+          "region": "West",
+          "total_sales": 6271.25
+        },
+        {
+          "product_id": "P05",
+          "region": "West",
+          "total_sales": 6462.25
+        }
+      ],
+      "sections": [],
+      "sheet": "Merged",
+      "source": "aggregate",
+      "title": "",
+      "types": {
+        "product_id": "string",
+        "region": "string",
+        "total_sales": "number"
+      },
+      "unique_by": []
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "batch0.csv"
+      },
+      "id": "read0",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "path": "batch1.xlsx"
+      },
+      "id": "read1",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "path": "batch2.csv"
+      },
+      "id": "read2",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "sources": [
+          "read0",
+          "read1",
+          "read2"
+        ]
+      },
+      "id": "merge",
+      "kind": "concat"
+    },
+    {
+      "args": {
+        "group_by": [
+          "region",
+          "product_id"
+        ],
+        "metrics": [
+          {
+            "column": "sales",
+            "operation": "sum",
+            "output": "total_sales"
+          }
+        ],
+        "source": "merge"
+      },
+      "id": "aggregate",
+      "kind": "group"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": null,
+  "task_id": "ordinary_01"
+}

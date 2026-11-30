@@ -1,0 +1,9 @@
+{
+  "argument_match": {},
+  "fault_id": "2.0.1:recovery_00",
+  "fault_phase": "invalid_arguments",
+  "runner_action": null,
+  "target_step_id": "merge",
+  "target_tool": "merge_datasets",
+  "trigger_once": true
+}

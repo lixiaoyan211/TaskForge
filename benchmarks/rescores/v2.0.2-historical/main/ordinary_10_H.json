@@ -1,0 +1,146 @@
+{
+  "attempts": 3,
+  "capability": "markdown_extraction",
+  "case_id": "ordinary_10",
+  "category": "ordinary",
+  "context_metrics": {
+    "actual_request_prompt_tokens": 6354,
+    "actual_tokens_scope": "whole_model_request_not_context_alone",
+    "estimator": "characters_div_3_not_model_tokenizer",
+    "max_estimated_context_tokens": 595,
+    "observations": 3
+  },
+  "cost_rmb": 0.016892,
+  "dataset_version": "2.0.2",
+  "diagnostics": {},
+  "domain": "project",
+  "error": null,
+  "fault_expected": false,
+  "fault_triggered": false,
+  "mode": "artifact_rescore",
+  "oracle": {
+    "evaluation_version": "2.0.2",
+    "passed": true,
+    "checks": {
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:active_projects.md": true,
+      "title:active_projects.md": true,
+      "sections:active_projects.md": true,
+      "columns:active_projects.md": true,
+      "rows:active_projects.md": true,
+      "values:active_projects.md": true,
+      "nulls:active_projects.md": true,
+      "no_duplicate_publication": true
+    },
+    "quality_checks": {
+      "nonempty_sections:active_projects.md": true
+    },
+    "quality_score": 1.0,
+    "write_executions": 1,
+    "published_artifacts": 1,
+    "duplicate_writes": 0,
+    "constraint_passed": 3,
+    "constraint_total": 3,
+    "expected_outcome": "completed"
+  },
+  "recovery_eligible": true,
+  "requests": 4,
+  "returncode": 0,
+  "seconds": 12.530999999959022,
+  "stderr": "",
+  "suite": "main",
+  "task_id": "600a9369f0a342ea943e8f0c177fdc3c",
+  "task_status": "completed",
+  "token_usage": [
+    {
+      "completion_tokens": 435,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 2815,
+      "prompt_cache_miss_tokens": 134,
+      "prompt_tokens": 2949,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2815
+      },
+      "total_tokens": 3384
+    },
+    {
+      "completion_tokens": 19,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 483,
+      "prompt_tokens": 867,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 886
+    },
+    {
+      "completion_tokens": 42,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 615,
+      "prompt_tokens": 1255,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "total_tokens": 1297
+    },
+    {
+      "completion_tokens": 27,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 771,
+      "prompt_tokens": 1283,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 1310
+    }
+  ],
+  "variant": "H",
+  "source_mode": "model",
+  "source_dataset_version": "2.0.1",
+  "source_run_id": "47d611f086974955b02288afd2f09c58",
+  "evidence_type": "post_hoc_seen_artifacts_not_unseen_test",
+  "original_oracle": {
+    "checks": {
+      "columns:active_projects.md": true,
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:active_projects.md": true,
+      "no_duplicate_publication": true,
+      "nulls:active_projects.md": true,
+      "rows:active_projects.md": true,
+      "sections:active_projects.md": true,
+      "title:active_projects.md": true,
+      "values:active_projects.md": true
+    },
+    "constraint_passed": 3,
+    "constraint_total": 3,
+    "duplicate_writes": 0,
+    "expected_outcome": "completed",
+    "passed": true,
+    "published_artifacts": 1,
+    "quality_checks": {
+      "nonempty_sections:active_projects.md": true
+    },
+    "quality_score": 1.0,
+    "write_executions": 1
+  },
+  "source_record_sha256": "224d50f71c1979995c270de4dae433ab48e23be110362639b4802590bc296ee1",
+  "source_trace_sha256": "2332b06375cf8ad40893fd49a20b8136ca9247de3385d107f9de2124477ddbea",
+  "oracle_sha256": "17481ef01b2886b6275fe9c36af3663c0af84f11fbf9afc8bf9918128ec5514a",
+  "delivered_artifact_checksums": {
+    "d416c7c488f24429ae06c839bc90a28fa": "02d6661aedd919c8f4521cd0cec001a413935f146becd7bc5941c0c454e007c6"
+  },
+  "resource_metrics_scope": "original execution only; not new calls, tokens, seconds or cost"
+}

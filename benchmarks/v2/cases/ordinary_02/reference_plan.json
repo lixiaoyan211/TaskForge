@@ -1,0 +1,113 @@
+{
+  "goal": "Read only Measurements in experiments.xlsx. Exclude missing or negative result. Group by group and compute non-null result count as samples, result mean as mean_result rounded to 3 decimals, and temperature max as max_temperature. Deliver experiments.xlsx sheet Statistics. Do not include Archived or Readme rows.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/experiments.xlsx",
+        "sheet_name": "Measurements"
+      },
+      "depends_on": [],
+      "description": "read read_measurements",
+      "step_id": "read_measurements",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "read_measurements"
+        },
+        "filters": [
+          {
+            "column": "result",
+            "op": "not_null",
+            "value": null
+          },
+          {
+            "column": "result",
+            "op": "ge",
+            "value": 0
+          }
+        ]
+      },
+      "depends_on": [
+        "read_measurements"
+      ],
+      "description": "transform valid",
+      "step_id": "valid",
+      "tool": "transform_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "valid"
+        },
+        "group_by": [
+          "group"
+        ],
+        "metrics": [
+          {
+            "column": "result",
+            "operation": "count",
+            "output": "samples"
+          },
+          {
+            "column": "result",
+            "operation": "mean",
+            "output": "mean_result"
+          },
+          {
+            "column": "temperature",
+            "operation": "max",
+            "output": "max_temperature"
+          }
+        ]
+      },
+      "depends_on": [
+        "valid"
+      ],
+      "description": "group aggregate",
+      "step_id": "aggregate",
+      "tool": "aggregate_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "aggregate"
+        },
+        "round_decimals": {
+          "mean_result": 3
+        }
+      },
+      "depends_on": [
+        "aggregate"
+      ],
+      "description": "transform rounded",
+      "step_id": "rounded",
+      "tool": "transform_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "rounded"
+        },
+        "name": "experiments.xlsx",
+        "sheet_name": "Statistics"
+      },
+      "depends_on": [
+        "rounded"
+      ],
+      "description": "Deliver experiments.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "experiments.xlsx"
+    ]
+  }
+}

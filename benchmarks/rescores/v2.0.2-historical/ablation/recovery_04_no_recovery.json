@@ -1,0 +1,158 @@
+{
+  "attempts": 5,
+  "capability": "checkpoint_consistency",
+  "case_id": "recovery_04",
+  "category": "recovery",
+  "context_metrics": {
+    "actual_request_prompt_tokens": 10475,
+    "actual_tokens_scope": "whole_model_request_not_context_alone",
+    "estimator": "characters_div_3_not_model_tokenizer",
+    "max_estimated_context_tokens": 999,
+    "observations": 5
+  },
+  "cost_rmb": 0.030549999999999997,
+  "dataset_version": "2.0.2",
+  "diagnostics": {},
+  "domain": "sales",
+  "error": null,
+  "fault_expected": true,
+  "fault_triggered": true,
+  "mode": "artifact_rescore",
+  "oracle": {
+    "evaluation_version": "2.0.2",
+    "passed": false,
+    "checks": {
+      "completed": false,
+      "exact_deliveries": false,
+      "exists:metrics.xlsx": false,
+      "exists:metrics.md": false,
+      "no_duplicate_publication": true,
+      "fault_triggered": true
+    },
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 1,
+    "published_artifacts": 1,
+    "duplicate_writes": 0,
+    "constraint_passed": 0,
+    "constraint_total": 1,
+    "expected_outcome": "completed"
+  },
+  "recovery_eligible": true,
+  "requests": 6,
+  "returncode": 86,
+  "seconds": 14.969000000040978,
+  "stderr": "",
+  "suite": "ablation",
+  "task_id": "7cb0cd70dbd043769f0f245a35e81618",
+  "task_status": "interrupted",
+  "token_usage": [
+    {
+      "completion_tokens": 1026,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 2816,
+      "prompt_cache_miss_tokens": 226,
+      "prompt_tokens": 3042,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2816
+      },
+      "total_tokens": 4068
+    },
+    {
+      "completion_tokens": 20,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 327,
+      "prompt_tokens": 967,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "total_tokens": 987
+    },
+    {
+      "completion_tokens": 29,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 587,
+      "prompt_tokens": 1355,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 768
+      },
+      "total_tokens": 1384
+    },
+    {
+      "completion_tokens": 91,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 882,
+      "prompt_tokens": 1650,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 768
+      },
+      "total_tokens": 1741
+    },
+    {
+      "completion_tokens": 15,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1076,
+      "prompt_tokens": 1844,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 768
+      },
+      "total_tokens": 1859
+    },
+    {
+      "completion_tokens": 19,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 977,
+      "prompt_tokens": 1617,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "total_tokens": 1636
+    }
+  ],
+  "variant": "no_recovery",
+  "source_mode": "model",
+  "source_dataset_version": "2.0.1",
+  "source_run_id": "a31bfdc69ec9450b83f655d1e04a4d5a",
+  "evidence_type": "post_hoc_seen_artifacts_not_unseen_test",
+  "original_oracle": {
+    "checks": {
+      "completed": false,
+      "exact_deliveries": false,
+      "exists:metrics.md": false,
+      "exists:metrics.xlsx": false,
+      "fault_triggered": true,
+      "no_duplicate_publication": true
+    },
+    "constraint_passed": 0,
+    "constraint_total": 1,
+    "duplicate_writes": 0,
+    "expected_outcome": "completed",
+    "passed": false,
+    "published_artifacts": 1,
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 1
+  },
+  "source_record_sha256": "c6e762b25059c025169ef89d49184362a8df7a11f076dcd2195f2299a1feb88a",
+  "source_trace_sha256": "1c63a7a8ad16ee433818a8de3ec87431be776cff03c0e7dbf5d6dc48a2c91834",
+  "oracle_sha256": "3e7503e44794431e7e3b1951b5c7b7006ea23247a88222ac6b5b9a19b9e4a2d2",
+  "delivered_artifact_checksums": {},
+  "resource_metrics_scope": "original execution only; not new calls, tokens, seconds or cost"
+}

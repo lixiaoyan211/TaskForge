@@ -1,0 +1,9 @@
+{
+  "files": {
+    "inputs/orders.csv": "91c6d65b7466c87c3d53abed42512912c546684aa838d3419c84c40e62351366",
+    "oracle.json": "24aa1d493c4b46ae87cd850af68e692e2ca8e89d82ce836852d6ec65917e93d0",
+    "reference_plan.json": "b8e8e605e8ef603721f923190ba873d2360d77540c51758b0d8d7cdfafe5d0a9",
+    "task.json": "7de67d192a64455c13bca76dc24ed3cf6c68ca31fdb23b86ac766e82105375ad"
+  },
+  "version": "2.0.2"
+}

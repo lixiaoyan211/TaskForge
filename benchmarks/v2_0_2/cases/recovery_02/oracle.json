@@ -1,0 +1,208 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.2",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "employee_id",
+        "department",
+        "salary",
+        "start_date"
+      ],
+      "date_columns": [],
+      "date_storage_types": {},
+      "decimal_places": {},
+      "name": "employees_clean.xlsx",
+      "row_count": 24,
+      "rows": [
+        {
+          "department": "Unknown",
+          "employee_id": "E000",
+          "salary": 0,
+          "start_date": "2025-01-01"
+        },
+        {
+          "department": "Finance",
+          "employee_id": "E001",
+          "salary": 6200,
+          "start_date": "2025-02-01"
+        },
+        {
+          "department": "Operations",
+          "employee_id": "E002",
+          "salary": 6400,
+          "start_date": "2025-03-01"
+        },
+        {
+          "department": "Engineering",
+          "employee_id": "E003",
+          "salary": 6600,
+          "start_date": "2025-04-01"
+        },
+        {
+          "department": "Finance",
+          "employee_id": "E004",
+          "salary": 6800,
+          "start_date": "2025-05-01"
+        },
+        {
+          "department": "Operations",
+          "employee_id": "E005",
+          "salary": 7000,
+          "start_date": "2025-06-01"
+        },
+        {
+          "department": "Engineering",
+          "employee_id": "E006",
+          "salary": 7200,
+          "start_date": "2025-07-01"
+        },
+        {
+          "department": "Finance",
+          "employee_id": "E007",
+          "salary": 0,
+          "start_date": "2025-08-01"
+        },
+        {
+          "department": "Operations",
+          "employee_id": "E008",
+          "salary": 7600,
+          "start_date": "2025-09-01"
+        },
+        {
+          "department": "Engineering",
+          "employee_id": "E009",
+          "salary": 7800,
+          "start_date": "2025-10-01"
+        },
+        {
+          "department": "Finance",
+          "employee_id": "E010",
+          "salary": 8000,
+          "start_date": "2025-11-01"
+        },
+        {
+          "department": "Unknown",
+          "employee_id": "E011",
+          "salary": 8200,
+          "start_date": "2025-12-01"
+        },
+        {
+          "department": "Engineering",
+          "employee_id": "E012",
+          "salary": 8400,
+          "start_date": "2025-01-01"
+        },
+        {
+          "department": "Finance",
+          "employee_id": "E013",
+          "salary": 8600,
+          "start_date": "2025-02-01"
+        },
+        {
+          "department": "Operations",
+          "employee_id": "E014",
+          "salary": 0,
+          "start_date": "2025-03-01"
+        },
+        {
+          "department": "Engineering",
+          "employee_id": "E015",
+          "salary": 9000,
+          "start_date": "2025-04-01"
+        },
+        {
+          "department": "Finance",
+          "employee_id": "E016",
+          "salary": 9200,
+          "start_date": "2025-05-01"
+        },
+        {
+          "department": "Operations",
+          "employee_id": "E017",
+          "salary": 9400,
+          "start_date": "2025-06-01"
+        },
+        {
+          "department": "Engineering",
+          "employee_id": "E018",
+          "salary": 9600,
+          "start_date": "2025-07-01"
+        },
+        {
+          "department": "Finance",
+          "employee_id": "E019",
+          "salary": 9800,
+          "start_date": "2025-08-01"
+        },
+        {
+          "department": "Operations",
+          "employee_id": "E020",
+          "salary": 10000,
+          "start_date": "2025-09-01"
+        },
+        {
+          "department": "Engineering",
+          "employee_id": "E021",
+          "salary": 0,
+          "start_date": "2025-10-01"
+        },
+        {
+          "department": "Unknown",
+          "employee_id": "E022",
+          "salary": 10400,
+          "start_date": "2025-11-01"
+        },
+        {
+          "department": "Operations",
+          "employee_id": "E023",
+          "salary": 10600,
+          "start_date": "2025-12-01"
+        }
+      ],
+      "sections": [],
+      "sheet": "Employees",
+      "source": "clean",
+      "title": "",
+      "types": {
+        "department": "string",
+        "employee_id": "string",
+        "salary": "number",
+        "start_date": "string"
+      },
+      "unique_by": [
+        "employee_id"
+      ]
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "employees.csv"
+      },
+      "id": "read",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "drop_duplicates": true,
+        "duplicate_subset": [
+          "employee_id"
+        ],
+        "fill_nulls": {
+          "department": "Unknown",
+          "salary": 0
+        },
+        "source": "read"
+      },
+      "id": "clean",
+      "kind": "clean"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": null,
+  "task_id": "recovery_02"
+}

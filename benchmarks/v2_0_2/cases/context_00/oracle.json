@@ -1,0 +1,759 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.2",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "order_id",
+        "date",
+        "region",
+        "sales"
+      ],
+      "date_columns": [
+        "date"
+      ],
+      "date_storage_types": {},
+      "decimal_places": {},
+      "name": "q1_sales.xlsx",
+      "row_count": 112,
+      "rows": [
+        {
+          "date": "2026-01-01",
+          "order_id": "O00000",
+          "region": "East",
+          "sales": 10
+        },
+        {
+          "date": "2026-01-02",
+          "order_id": "O00001",
+          "region": "West",
+          "sales": 27.25
+        },
+        {
+          "date": "2026-01-05",
+          "order_id": "O00004",
+          "region": "East",
+          "sales": 78
+        },
+        {
+          "date": "2026-01-06",
+          "order_id": "O00005",
+          "region": "West",
+          "sales": 95.25
+        },
+        {
+          "date": "2026-01-09",
+          "order_id": "O00008",
+          "region": "East",
+          "sales": 146
+        },
+        {
+          "date": "2026-01-10",
+          "order_id": "O00009",
+          "region": "West",
+          "sales": 163.25
+        },
+        {
+          "date": "2026-01-13",
+          "order_id": "O00012",
+          "region": "East",
+          "sales": 214
+        },
+        {
+          "date": "2026-01-14",
+          "order_id": "O00013",
+          "region": "West",
+          "sales": 231.25
+        },
+        {
+          "date": "2026-01-17",
+          "order_id": "O00016",
+          "region": "East",
+          "sales": 282
+        },
+        {
+          "date": "2026-01-18",
+          "order_id": "O00017",
+          "region": "West",
+          "sales": 299.25
+        },
+        {
+          "date": "2026-01-21",
+          "order_id": "O00020",
+          "region": "East",
+          "sales": 350
+        },
+        {
+          "date": "2026-01-22",
+          "order_id": "O00021",
+          "region": "West",
+          "sales": 367.25
+        },
+        {
+          "date": "2026-01-25",
+          "order_id": "O00024",
+          "region": "East",
+          "sales": 418
+        },
+        {
+          "date": "2026-01-26",
+          "order_id": "O00025",
+          "region": "West",
+          "sales": 435.25
+        },
+        {
+          "date": "2026-01-29",
+          "order_id": "O00028",
+          "region": "East",
+          "sales": 486
+        },
+        {
+          "date": "2026-01-30",
+          "order_id": "O00029",
+          "region": "West",
+          "sales": 503.25
+        },
+        {
+          "date": "2026-02-02",
+          "order_id": "O00032",
+          "region": "East",
+          "sales": 51
+        },
+        {
+          "date": "2026-02-03",
+          "order_id": "O00033",
+          "region": "West",
+          "sales": 68.25
+        },
+        {
+          "date": "2026-02-06",
+          "order_id": "O00036",
+          "region": "East",
+          "sales": 119
+        },
+        {
+          "date": "2026-02-07",
+          "order_id": "O00037",
+          "region": "West",
+          "sales": 136.25
+        },
+        {
+          "date": "2026-02-10",
+          "order_id": "O00040",
+          "region": "East",
+          "sales": 187
+        },
+        {
+          "date": "2026-02-11",
+          "order_id": "O00041",
+          "region": "West",
+          "sales": 204.25
+        },
+        {
+          "date": "2026-02-14",
+          "order_id": "O00044",
+          "region": "East",
+          "sales": 255
+        },
+        {
+          "date": "2026-02-15",
+          "order_id": "O00045",
+          "region": "West",
+          "sales": 272.25
+        },
+        {
+          "date": "2026-02-18",
+          "order_id": "O00048",
+          "region": "East",
+          "sales": 323
+        },
+        {
+          "date": "2026-02-19",
+          "order_id": "O00049",
+          "region": "West",
+          "sales": 340.25
+        },
+        {
+          "date": "2026-02-22",
+          "order_id": "O00052",
+          "region": "East",
+          "sales": 391
+        },
+        {
+          "date": "2026-02-23",
+          "order_id": "O00053",
+          "region": "West",
+          "sales": 408.25
+        },
+        {
+          "date": "2026-02-26",
+          "order_id": "O00056",
+          "region": "East",
+          "sales": 459
+        },
+        {
+          "date": "2026-02-27",
+          "order_id": "O00057",
+          "region": "West",
+          "sales": 476.25
+        },
+        {
+          "date": "2026-03-02",
+          "order_id": "O00060",
+          "region": "East",
+          "sales": 24
+        },
+        {
+          "date": "2026-03-03",
+          "order_id": "O00061",
+          "region": "West",
+          "sales": 41.25
+        },
+        {
+          "date": "2026-03-06",
+          "order_id": "O00064",
+          "region": "East",
+          "sales": 92
+        },
+        {
+          "date": "2026-03-07",
+          "order_id": "O00065",
+          "region": "West",
+          "sales": 109.25
+        },
+        {
+          "date": "2026-03-10",
+          "order_id": "O00068",
+          "region": "East",
+          "sales": 160
+        },
+        {
+          "date": "2026-03-11",
+          "order_id": "O00069",
+          "region": "West",
+          "sales": 177.25
+        },
+        {
+          "date": "2026-03-14",
+          "order_id": "O00072",
+          "region": "East",
+          "sales": 228
+        },
+        {
+          "date": "2026-03-15",
+          "order_id": "O00073",
+          "region": "West",
+          "sales": 245.25
+        },
+        {
+          "date": "2026-03-18",
+          "order_id": "O00076",
+          "region": "East",
+          "sales": 296
+        },
+        {
+          "date": "2026-03-19",
+          "order_id": "O00077",
+          "region": "West",
+          "sales": 313.25
+        },
+        {
+          "date": "2026-03-22",
+          "order_id": "O00080",
+          "region": "East",
+          "sales": 364
+        },
+        {
+          "date": "2026-03-23",
+          "order_id": "O00081",
+          "region": "West",
+          "sales": 381.25
+        },
+        {
+          "date": "2026-03-26",
+          "order_id": "O00084",
+          "region": "East",
+          "sales": 432
+        },
+        {
+          "date": "2026-03-27",
+          "order_id": "O00085",
+          "region": "West",
+          "sales": 449.25
+        },
+        {
+          "date": "2026-03-30",
+          "order_id": "O00088",
+          "region": "East",
+          "sales": 500
+        },
+        {
+          "date": "2026-03-31",
+          "order_id": "O00089",
+          "region": "West",
+          "sales": 14.25
+        },
+        {
+          "date": "2026-01-01",
+          "order_id": "O00180",
+          "region": "East",
+          "sales": 52
+        },
+        {
+          "date": "2026-01-02",
+          "order_id": "O00181",
+          "region": "West",
+          "sales": 69.25
+        },
+        {
+          "date": "2026-01-05",
+          "order_id": "O00184",
+          "region": "East",
+          "sales": 120
+        },
+        {
+          "date": "2026-01-06",
+          "order_id": "O00185",
+          "region": "West",
+          "sales": 137.25
+        },
+        {
+          "date": "2026-01-09",
+          "order_id": "O00188",
+          "region": "East",
+          "sales": 188
+        },
+        {
+          "date": "2026-01-10",
+          "order_id": "O00189",
+          "region": "West",
+          "sales": 205.25
+        },
+        {
+          "date": "2026-01-13",
+          "order_id": "O00192",
+          "region": "East",
+          "sales": 256
+        },
+        {
+          "date": "2026-01-14",
+          "order_id": "O00193",
+          "region": "West",
+          "sales": 273.25
+        },
+        {
+          "date": "2026-01-17",
+          "order_id": "O00196",
+          "region": "East",
+          "sales": 324
+        },
+        {
+          "date": "2026-01-18",
+          "order_id": "O00197",
+          "region": "West",
+          "sales": 341.25
+        },
+        {
+          "date": "2026-01-21",
+          "order_id": "O00200",
+          "region": "East",
+          "sales": 392
+        },
+        {
+          "date": "2026-01-22",
+          "order_id": "O00201",
+          "region": "West",
+          "sales": 409.25
+        },
+        {
+          "date": "2026-01-25",
+          "order_id": "O00204",
+          "region": "East",
+          "sales": 460
+        },
+        {
+          "date": "2026-01-26",
+          "order_id": "O00205",
+          "region": "West",
+          "sales": 477.25
+        },
+        {
+          "date": "2026-01-29",
+          "order_id": "O00208",
+          "region": "East",
+          "sales": 25
+        },
+        {
+          "date": "2026-01-30",
+          "order_id": "O00209",
+          "region": "West",
+          "sales": 42.25
+        },
+        {
+          "date": "2026-02-02",
+          "order_id": "O00212",
+          "region": "East",
+          "sales": 93
+        },
+        {
+          "date": "2026-02-03",
+          "order_id": "O00213",
+          "region": "West",
+          "sales": 110.25
+        },
+        {
+          "date": "2026-02-06",
+          "order_id": "O00216",
+          "region": "East",
+          "sales": 161
+        },
+        {
+          "date": "2026-02-07",
+          "order_id": "O00217",
+          "region": "West",
+          "sales": 178.25
+        },
+        {
+          "date": "2026-02-10",
+          "order_id": "O00220",
+          "region": "East",
+          "sales": 229
+        },
+        {
+          "date": "2026-02-11",
+          "order_id": "O00221",
+          "region": "West",
+          "sales": 246.25
+        },
+        {
+          "date": "2026-02-14",
+          "order_id": "O00224",
+          "region": "East",
+          "sales": 297
+        },
+        {
+          "date": "2026-02-15",
+          "order_id": "O00225",
+          "region": "West",
+          "sales": 314.25
+        },
+        {
+          "date": "2026-02-18",
+          "order_id": "O00228",
+          "region": "East",
+          "sales": 365
+        },
+        {
+          "date": "2026-02-19",
+          "order_id": "O00229",
+          "region": "West",
+          "sales": 382.25
+        },
+        {
+          "date": "2026-02-22",
+          "order_id": "O00232",
+          "region": "East",
+          "sales": 433
+        },
+        {
+          "date": "2026-02-23",
+          "order_id": "O00233",
+          "region": "West",
+          "sales": 450.25
+        },
+        {
+          "date": "2026-02-26",
+          "order_id": "O00236",
+          "region": "East",
+          "sales": 501
+        },
+        {
+          "date": "2026-02-27",
+          "order_id": "O00237",
+          "region": "West",
+          "sales": 15.25
+        },
+        {
+          "date": "2026-03-02",
+          "order_id": "O00240",
+          "region": "East",
+          "sales": 66
+        },
+        {
+          "date": "2026-03-03",
+          "order_id": "O00241",
+          "region": "West",
+          "sales": 83.25
+        },
+        {
+          "date": "2026-03-06",
+          "order_id": "O00244",
+          "region": "East",
+          "sales": 134
+        },
+        {
+          "date": "2026-03-07",
+          "order_id": "O00245",
+          "region": "West",
+          "sales": 151.25
+        },
+        {
+          "date": "2026-03-10",
+          "order_id": "O00248",
+          "region": "East",
+          "sales": 202
+        },
+        {
+          "date": "2026-03-11",
+          "order_id": "O00249",
+          "region": "West",
+          "sales": 219.25
+        },
+        {
+          "date": "2026-03-14",
+          "order_id": "O00252",
+          "region": "East",
+          "sales": 270
+        },
+        {
+          "date": "2026-03-15",
+          "order_id": "O00253",
+          "region": "West",
+          "sales": 287.25
+        },
+        {
+          "date": "2026-03-18",
+          "order_id": "O00256",
+          "region": "East",
+          "sales": 338
+        },
+        {
+          "date": "2026-03-19",
+          "order_id": "O00257",
+          "region": "West",
+          "sales": 355.25
+        },
+        {
+          "date": "2026-03-22",
+          "order_id": "O00260",
+          "region": "East",
+          "sales": 406
+        },
+        {
+          "date": "2026-03-23",
+          "order_id": "O00261",
+          "region": "West",
+          "sales": 423.25
+        },
+        {
+          "date": "2026-03-26",
+          "order_id": "O00264",
+          "region": "East",
+          "sales": 474
+        },
+        {
+          "date": "2026-03-27",
+          "order_id": "O00265",
+          "region": "West",
+          "sales": 491.25
+        },
+        {
+          "date": "2026-03-30",
+          "order_id": "O00268",
+          "region": "East",
+          "sales": 39
+        },
+        {
+          "date": "2026-03-31",
+          "order_id": "O00269",
+          "region": "West",
+          "sales": 56.25
+        },
+        {
+          "date": "2026-01-01",
+          "order_id": "O00360",
+          "region": "East",
+          "sales": 94
+        },
+        {
+          "date": "2026-01-02",
+          "order_id": "O00361",
+          "region": "West",
+          "sales": 111.25
+        },
+        {
+          "date": "2026-01-05",
+          "order_id": "O00364",
+          "region": "East",
+          "sales": 162
+        },
+        {
+          "date": "2026-01-06",
+          "order_id": "O00365",
+          "region": "West",
+          "sales": 179.25
+        },
+        {
+          "date": "2026-01-09",
+          "order_id": "O00368",
+          "region": "East",
+          "sales": 230
+        },
+        {
+          "date": "2026-01-10",
+          "order_id": "O00369",
+          "region": "West",
+          "sales": 247.25
+        },
+        {
+          "date": "2026-01-13",
+          "order_id": "O00372",
+          "region": "East",
+          "sales": 298
+        },
+        {
+          "date": "2026-01-14",
+          "order_id": "O00373",
+          "region": "West",
+          "sales": 315.25
+        },
+        {
+          "date": "2026-01-17",
+          "order_id": "O00376",
+          "region": "East",
+          "sales": 366
+        },
+        {
+          "date": "2026-01-18",
+          "order_id": "O00377",
+          "region": "West",
+          "sales": 383.25
+        },
+        {
+          "date": "2026-01-21",
+          "order_id": "O00380",
+          "region": "East",
+          "sales": 434
+        },
+        {
+          "date": "2026-01-22",
+          "order_id": "O00381",
+          "region": "West",
+          "sales": 451.25
+        },
+        {
+          "date": "2026-01-25",
+          "order_id": "O00384",
+          "region": "East",
+          "sales": 502
+        },
+        {
+          "date": "2026-01-26",
+          "order_id": "O00385",
+          "region": "West",
+          "sales": 16.25
+        },
+        {
+          "date": "2026-01-29",
+          "order_id": "O00388",
+          "region": "East",
+          "sales": 67
+        },
+        {
+          "date": "2026-01-30",
+          "order_id": "O00389",
+          "region": "West",
+          "sales": 84.25
+        },
+        {
+          "date": "2026-02-02",
+          "order_id": "O00392",
+          "region": "East",
+          "sales": 135
+        },
+        {
+          "date": "2026-02-03",
+          "order_id": "O00393",
+          "region": "West",
+          "sales": 152.25
+        },
+        {
+          "date": "2026-02-06",
+          "order_id": "O00396",
+          "region": "East",
+          "sales": 203
+        },
+        {
+          "date": "2026-02-07",
+          "order_id": "O00397",
+          "region": "West",
+          "sales": 220.25
+        }
+      ],
+      "sections": [],
+      "sheet": "Q1",
+      "source": "selected",
+      "title": "",
+      "types": {
+        "date": "date",
+        "order_id": "string",
+        "region": "string",
+        "sales": "number"
+      },
+      "unique_by": [
+        "order_id"
+      ]
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "sales.csv"
+      },
+      "id": "read",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "columns": [
+          "order_id",
+          "date",
+          "region",
+          "sales"
+        ],
+        "filters": [
+          {
+            "column": "date",
+            "op": "ge",
+            "value": "2026-01-01"
+          },
+          {
+            "column": "date",
+            "op": "lt",
+            "value": "2026-04-01"
+          },
+          {
+            "column": "region",
+            "op": "in",
+            "value": [
+              "East",
+              "West"
+            ]
+          }
+        ],
+        "sort_by": [
+          "order_id"
+        ],
+        "source": "read"
+      },
+      "id": "selected",
+      "kind": "transform"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": null,
+  "task_id": "context_00"
+}

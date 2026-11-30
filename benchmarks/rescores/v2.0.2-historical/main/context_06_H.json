@@ -1,0 +1,256 @@
+{
+  "attempts": 10,
+  "capability": "distributed_constraints",
+  "case_id": "context_06",
+  "category": "context",
+  "context_metrics": {
+    "actual_request_prompt_tokens": 22275,
+    "actual_tokens_scope": "whole_model_request_not_context_alone",
+    "estimator": "characters_div_3_not_model_tokenizer",
+    "max_estimated_context_tokens": 1770,
+    "observations": 10
+  },
+  "cost_rmb": 0.057486,
+  "dataset_version": "2.0.2",
+  "diagnostics": {},
+  "domain": "sales",
+  "error": null,
+  "fault_expected": false,
+  "fault_triggered": false,
+  "mode": "artifact_rescore",
+  "oracle": {
+    "evaluation_version": "2.0.2",
+    "passed": false,
+    "checks": {
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:regional_report.xlsx": true,
+      "sheets:regional_report.xlsx": true,
+      "cell_types:regional_report.xlsx": true,
+      "types:regional_report.xlsx": true,
+      "columns:regional_report.xlsx": true,
+      "rows:regional_report.xlsx": false,
+      "values:regional_report.xlsx": false,
+      "nulls:regional_report.xlsx": true,
+      "exists:regional_report.md": true,
+      "title:regional_report.md": true,
+      "sections:regional_report.md": true,
+      "precision:regional_report.md:sales_total": true,
+      "columns:regional_report.md": true,
+      "rows:regional_report.md": false,
+      "values:regional_report.md": false,
+      "nulls:regional_report.md": true,
+      "no_duplicate_publication": true
+    },
+    "quality_checks": {
+      "nonempty_sections:regional_report.md": true
+    },
+    "quality_score": 1.0,
+    "write_executions": 2,
+    "published_artifacts": 2,
+    "duplicate_writes": 0,
+    "constraint_passed": 5,
+    "constraint_total": 5,
+    "expected_outcome": "completed"
+  },
+  "recovery_eligible": true,
+  "requests": 11,
+  "returncode": 0,
+  "seconds": 24.936999999918044,
+  "stderr": "",
+  "suite": "main",
+  "task_id": "1e910630129c4021890ce9f0594ef622",
+  "task_status": "completed",
+  "token_usage": [
+    {
+      "completion_tokens": 1237,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 3328,
+      "prompt_cache_miss_tokens": 179,
+      "prompt_tokens": 3507,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 3328
+      },
+      "total_tokens": 4744
+    },
+    {
+      "completion_tokens": 13,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 826,
+      "prompt_tokens": 1210,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 1223
+    },
+    {
+      "completion_tokens": 15,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 569,
+      "prompt_tokens": 1465,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 896
+      },
+      "total_tokens": 1480
+    },
+    {
+      "completion_tokens": 29,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1138,
+      "prompt_tokens": 1522,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 1551
+    },
+    {
+      "completion_tokens": 13,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1239,
+      "prompt_tokens": 1623,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 1636
+    },
+    {
+      "completion_tokens": 20,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1267,
+      "prompt_tokens": 1651,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 1671
+    },
+    {
+      "completion_tokens": 36,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1309,
+      "prompt_tokens": 1821,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 1857
+    },
+    {
+      "completion_tokens": 25,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1936,
+      "prompt_tokens": 2320,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 2345
+    },
+    {
+      "completion_tokens": 57,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 2031,
+      "prompt_tokens": 2543,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 2600
+    },
+    {
+      "completion_tokens": 21,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1981,
+      "prompt_tokens": 2365,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 2386
+    },
+    {
+      "completion_tokens": 151,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1736,
+      "prompt_tokens": 2248,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 2399
+    }
+  ],
+  "variant": "H",
+  "source_mode": "model",
+  "source_dataset_version": "2.0.1",
+  "source_run_id": "47d611f086974955b02288afd2f09c58",
+  "evidence_type": "post_hoc_seen_artifacts_not_unseen_test",
+  "original_oracle": {
+    "checks": {
+      "cell_types:regional_report.xlsx": true,
+      "columns:regional_report.md": true,
+      "columns:regional_report.xlsx": true,
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:regional_report.md": true,
+      "exists:regional_report.xlsx": true,
+      "no_duplicate_publication": true,
+      "nulls:regional_report.md": true,
+      "nulls:regional_report.xlsx": true,
+      "precision:regional_report.md:sales_total": true,
+      "rows:regional_report.md": false,
+      "rows:regional_report.xlsx": false,
+      "sections:regional_report.md": true,
+      "sheets:regional_report.xlsx": true,
+      "title:regional_report.md": true,
+      "types:regional_report.xlsx": true,
+      "values:regional_report.md": false,
+      "values:regional_report.xlsx": false
+    },
+    "constraint_passed": 5,
+    "constraint_total": 5,
+    "duplicate_writes": 0,
+    "expected_outcome": "completed",
+    "passed": false,
+    "published_artifacts": 2,
+    "quality_checks": {
+      "nonempty_sections:regional_report.md": true
+    },
+    "quality_score": 1.0,
+    "write_executions": 2
+  },
+  "source_record_sha256": "57f215ce5be9c0a8715925af7e93ae8bc328c947f9a337976a257e5ea18ebd53",
+  "source_trace_sha256": "1bd7b424675cc9464c224e1bc7212edaa6af83c0d5d684b8e9420356af0c6192",
+  "oracle_sha256": "ab7c53c4c698875c1af1bcb3deb9a6e476dc9a235f9e67bad5a7091797de2a41",
+  "delivered_artifact_checksums": {
+    "e57f69676d284afd83a33f99c35a4fe0a": "b5738c22c61c1ce0c1c82ad3363097d045a3442e591df6c59de6de4edb93d2de",
+    "c55c3c2b67164afeb677667c57559072a": "a570b95f9508286bb11d290fd96b09e69a06ef4707730b93fdc30f321c444368"
+  },
+  "resource_metrics_scope": "original execution only; not new calls, tokens, seconds or cost"
+}

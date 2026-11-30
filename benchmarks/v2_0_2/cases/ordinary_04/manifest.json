@@ -1,0 +1,9 @@
+{
+  "files": {
+    "inputs/employees.csv": "2d1018d0e008bb7968d146d1b92ba2b1a46ef8f486cc657daa8a461b8df293ff",
+    "oracle.json": "511b8ab35b7ab87b18d05e5c96ab77377c00f7f5fb457f84595aff14a77bf378",
+    "reference_plan.json": "0e659b207f900a6fc5aa8029482732e2cc4857616ea456bc0c434d1c5994d169",
+    "task.json": "f855e2057d0b54666db117344828b5e925cae9a680b396ff55d89c33fc01cc42"
+  },
+  "version": "2.0.2"
+}

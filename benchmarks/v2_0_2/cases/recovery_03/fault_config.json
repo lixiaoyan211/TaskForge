@@ -1,0 +1,11 @@
+{
+  "argument_match": {
+    "name": "merged.xlsx"
+  },
+  "fault_id": "2.0.1:recovery_03",
+  "fault_phase": "after_publish",
+  "runner_action": null,
+  "target_step_id": "excel",
+  "target_tool": "write_excel",
+  "trigger_once": true
+}

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "inputs/experiments.xlsx": "46a7bc75c9993b2592c228578dd38305462b709d5762c82992b0d77817498892",
+    "oracle.json": "cdb23814a537d47be36493c6c7990259dc4afcf2d89ec5ab2422d5c43d3b0496",
+    "reference_plan.json": "a15d9661f18f1bb279f641346817c78127ddad5c7dbdd6a7c5e1cd072cb30b80",
+    "task.json": "74306b42daf7f3543760763d30bc478cd92a938717d3d5139a23b669168385d4"
+  },
+  "version": "2.0.1"
+}

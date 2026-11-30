@@ -1,0 +1,10 @@
+{
+  "files": {
+    "inputs/batch0.csv": "25a7c05e3e6e73a67d4cad39b276b56c212f6d420125e41064bb9db71a94165f",
+    "inputs/batch1.csv": "493dc23e09ecccc3dd19e9fa24bae0052957cbbcb838ca6048e989bb69b75a0f",
+    "oracle.json": "f4747766ab3684504471ae97499624bdc7aadfcdc01a02940e103ea639c19408",
+    "reference_plan.json": "66c6e10d0355528382cab221742df3984212852aa6c5d88796bbb44a96044204",
+    "task.json": "02ea18aee9ed5b1f608c371b8d405aad877453bb1d575eeb22caa235de7e4a73"
+  },
+  "version": "2.0.2"
+}

@@ -1,0 +1,67 @@
+{
+  "goal": "Extract the Projects table in projects.md, select status active, retain project_id,owner,deadline. Produce only active_projects.md titled Active projects with a Results section and the selected table.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/projects.md",
+        "section": "Projects"
+      },
+      "depends_on": [],
+      "description": "extract extract",
+      "step_id": "extract",
+      "tool": "extract_markdown_table"
+    },
+    {
+      "arguments": {
+        "columns": [
+          "project_id",
+          "owner",
+          "deadline"
+        ],
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "extract"
+        },
+        "filters": [
+          {
+            "column": "status",
+            "op": "eq",
+            "value": "active"
+          }
+        ]
+      },
+      "depends_on": [
+        "extract"
+      ],
+      "description": "transform active",
+      "step_id": "active",
+      "tool": "transform_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "active"
+        },
+        "decimal_places": {},
+        "name": "active_projects.md",
+        "notes": "",
+        "sections": [
+          "Results"
+        ],
+        "title": "Active projects"
+      },
+      "depends_on": [
+        "active"
+      ],
+      "description": "Deliver active_projects.md",
+      "step_id": "report",
+      "tool": "write_markdown"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "active_projects.md"
+    ]
+  }
+}

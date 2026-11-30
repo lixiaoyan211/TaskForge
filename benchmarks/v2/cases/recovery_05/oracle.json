@@ -1,0 +1,276 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.1",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "product_id",
+        "warehouse",
+        "stock",
+        "product",
+        "category",
+        "price"
+      ],
+      "decimal_places": {},
+      "name": "inventory.xlsx",
+      "row_count": 24,
+      "rows": [
+        {
+          "category": "hardware",
+          "price": 8.5,
+          "product": "Product-0",
+          "product_id": "P00",
+          "stock": 10,
+          "warehouse": "W1"
+        },
+        {
+          "category": "office",
+          "price": 10.5,
+          "product": "Product-1",
+          "product_id": "P01",
+          "stock": 13,
+          "warehouse": "W2"
+        },
+        {
+          "category": "hardware",
+          "price": 12.5,
+          "product": "Product-2",
+          "product_id": "P02",
+          "stock": 16,
+          "warehouse": "W3"
+        },
+        {
+          "category": "office",
+          "price": 14.5,
+          "product": "Product-3",
+          "product_id": "P03",
+          "stock": 19,
+          "warehouse": "W1"
+        },
+        {
+          "category": "hardware",
+          "price": 16.5,
+          "product": "Product-4",
+          "product_id": "P04",
+          "stock": 22,
+          "warehouse": "W2"
+        },
+        {
+          "category": "office",
+          "price": 18.5,
+          "product": "Product-5",
+          "product_id": "P05",
+          "stock": 25,
+          "warehouse": "W3"
+        },
+        {
+          "category": "hardware",
+          "price": 20.5,
+          "product": "Product-6",
+          "product_id": "P06",
+          "stock": 28,
+          "warehouse": "W1"
+        },
+        {
+          "category": "office",
+          "price": 22.5,
+          "product": "Product-7",
+          "product_id": "P07",
+          "stock": 31,
+          "warehouse": "W2"
+        },
+        {
+          "category": "hardware",
+          "price": 8.5,
+          "product": "Product-0",
+          "product_id": "P00",
+          "stock": 34,
+          "warehouse": "W3"
+        },
+        {
+          "category": "office",
+          "price": 10.5,
+          "product": "Product-1",
+          "product_id": "P01",
+          "stock": 37,
+          "warehouse": "W1"
+        },
+        {
+          "category": "hardware",
+          "price": 12.5,
+          "product": "Product-2",
+          "product_id": "P02",
+          "stock": 40,
+          "warehouse": "W2"
+        },
+        {
+          "category": "office",
+          "price": 14.5,
+          "product": "Product-3",
+          "product_id": "P03",
+          "stock": 43,
+          "warehouse": "W3"
+        },
+        {
+          "category": "hardware",
+          "price": 16.5,
+          "product": "Product-4",
+          "product_id": "P04",
+          "stock": 46,
+          "warehouse": "W1"
+        },
+        {
+          "category": "office",
+          "price": 18.5,
+          "product": "Product-5",
+          "product_id": "P05",
+          "stock": 49,
+          "warehouse": "W2"
+        },
+        {
+          "category": "hardware",
+          "price": 20.5,
+          "product": "Product-6",
+          "product_id": "P06",
+          "stock": 52,
+          "warehouse": "W3"
+        },
+        {
+          "category": "office",
+          "price": 22.5,
+          "product": "Product-7",
+          "product_id": "P07",
+          "stock": 55,
+          "warehouse": "W1"
+        },
+        {
+          "category": "hardware",
+          "price": 8.5,
+          "product": "Product-0",
+          "product_id": "P00",
+          "stock": 58,
+          "warehouse": "W2"
+        },
+        {
+          "category": "office",
+          "price": 10.5,
+          "product": "Product-1",
+          "product_id": "P01",
+          "stock": 61,
+          "warehouse": "W3"
+        },
+        {
+          "category": "hardware",
+          "price": 12.5,
+          "product": "Product-2",
+          "product_id": "P02",
+          "stock": 64,
+          "warehouse": "W1"
+        },
+        {
+          "category": "office",
+          "price": 14.5,
+          "product": "Product-3",
+          "product_id": "P03",
+          "stock": 67,
+          "warehouse": "W2"
+        },
+        {
+          "category": "hardware",
+          "price": 16.5,
+          "product": "Product-4",
+          "product_id": "P04",
+          "stock": 70,
+          "warehouse": "W3"
+        },
+        {
+          "category": "office",
+          "price": 18.5,
+          "product": "Product-5",
+          "product_id": "P05",
+          "stock": 73,
+          "warehouse": "W1"
+        },
+        {
+          "category": "hardware",
+          "price": 20.5,
+          "product": "Product-6",
+          "product_id": "P06",
+          "stock": 76,
+          "warehouse": "W2"
+        },
+        {
+          "category": "office",
+          "price": 22.5,
+          "product": "Product-7",
+          "product_id": "P07",
+          "stock": 79,
+          "warehouse": "W3"
+        }
+      ],
+      "sections": [],
+      "sheet": "Stock",
+      "source": "selected",
+      "title": "",
+      "types": {
+        "category": "string",
+        "price": "number",
+        "product": "string",
+        "product_id": "string",
+        "stock": "number",
+        "warehouse": "string"
+      },
+      "unique_by": []
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "stock.csv"
+      },
+      "id": "read_stock",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "path": "products.xlsx",
+        "sheet_name": "Data"
+      },
+      "id": "read_products",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "how": "inner",
+        "left": "read_stock",
+        "on": [
+          "product_id"
+        ],
+        "right": "read_products"
+      },
+      "id": "joined",
+      "kind": "join"
+    },
+    {
+      "args": {
+        "columns": [
+          "product_id",
+          "warehouse",
+          "stock",
+          "product",
+          "category",
+          "price"
+        ],
+        "source": "joined"
+      },
+      "id": "selected",
+      "kind": "transform"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": "duplicate_resume",
+  "task_id": "recovery_05"
+}

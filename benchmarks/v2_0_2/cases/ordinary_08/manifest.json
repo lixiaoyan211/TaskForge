@@ -1,0 +1,10 @@
+{
+  "files": {
+    "inputs/products.xlsx": "32d149e93bda064865cdb7e986491cfede0d8109e15e4c72aab788c729cbea52",
+    "inputs/stock.csv": "70b1a8612f3e8566f3c97148277dce0607bcea914932ed01e4fe996a494ec2f8",
+    "oracle.json": "1ac96325db8f22441a666e1abe529ab71280babb5e5eddad2f0bde0330281fa1",
+    "reference_plan.json": "ff8544d2a78a18d2576c5a55501e186545387d2a465248d9c68f6ce26f7d542b",
+    "task.json": "29d0f938283ffc3406e499a779244e565246100a30465f985373c86f16a68a54"
+  },
+  "version": "2.0.2"
+}

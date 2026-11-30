@@ -1,0 +1,11 @@
+{
+  "argument_match": {
+    "name": "inventory.xlsx"
+  },
+  "fault_id": "2.0.1:recovery_05",
+  "fault_phase": "after_publish",
+  "runner_action": "duplicate_resume",
+  "target_step_id": "excel",
+  "target_tool": "write_excel",
+  "trigger_once": true
+}

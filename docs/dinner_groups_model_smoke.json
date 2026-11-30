@@ -1,0 +1,68 @@
+{
+  "task_id": "2b89adba476648d7bbe366a1167a86d4",
+  "passed": true,
+  "independent_checks": {
+    "completed": true,
+    "single_delivery": true,
+    "filename": true,
+    "original_columns": true,
+    "row_count": true,
+    "all_original_row_values": true,
+    "total_bill_descending": true,
+    "Dinner_and_size_at_least_3": true
+  },
+  "mode": "model",
+  "original_user_goal": "请筛选晚餐且用餐人数不少于 3 人的记录，保留原始列，按消费金额从高到低排序，输出 dinner_groups.xlsx",
+  "sort_contracts": {
+    "dinner_groups.xlsx": {
+      "ascending": false,
+      "columns": [
+        "total_bill"
+      ],
+      "na_position": "last"
+    }
+  },
+  "expected_rows": 70,
+  "original_headers": [
+    "total_bill",
+    "tip",
+    "sex",
+    "smoker",
+    "day",
+    "time",
+    "size"
+  ],
+  "source_sha256": "e54cc4d2ce1bff65d32ca60b3e4b802e06bde1d7e7caf6f796f6bf7370e863b0",
+  "requests_total": 7,
+  "attempts": 3,
+  "final": {
+    "checks": {
+      "columns:dinner_groups.xlsx": true,
+      "necessary_steps": true,
+      "original_columns:dinner_groups.xlsx": true,
+      "original_columns_contract": true,
+      "output_values:write_xlsx": true,
+      "requested_sort:dinner_groups.xlsx": true,
+      "requested_sort_outputs": true,
+      "required_output:dinner_groups.xlsx": true,
+      "sort_order:dinner_groups.xlsx": true,
+      "worksheet:dinner_groups.xlsx": true
+    },
+    "failed": [],
+    "passed": true,
+    "unverified": []
+  },
+  "estimated_cost_rmb_total": 0.058016000000000005,
+  "artifacts": [
+    {
+      "artifact_id": "206f245964c5445ab4d1b003d45376fea",
+      "task_id": "2b89adba476648d7bbe366a1167a86d4",
+      "storage_path": "artifacts/206f245964c5445ab4d1b003d45376fea.xlsx",
+      "display_name": "dinner_groups.xlsx",
+      "checksum": "ab67ed0d3945d4e88f0c76b0e8e75a20908a5e06c83f43d04dd824111505441e",
+      "execution_id": "206f245964c5445ab4d1b003d45376fe",
+      "verified": true
+    }
+  ],
+  "note": "CSV + Decimal + row Counter; independent of runtime filtering/sorting/evaluation; no model calls."
+}

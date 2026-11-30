@@ -1,0 +1,10 @@
+{
+  "files": {
+    "fault_config.json": "f3a1bf950de343ac4a1d12b2991ec4d5731c03fffd05399fd71e10ba6a2db1b8",
+    "inputs/employees.csv": "2d1018d0e008bb7968d146d1b92ba2b1a46ef8f486cc657daa8a461b8df293ff",
+    "oracle.json": "468689af3bc2ceb39954468c7bf1ba25340ffd4b87d3f8e2f1701d3a90ea79e5",
+    "reference_plan.json": "0e659b207f900a6fc5aa8029482732e2cc4857616ea456bc0c434d1c5994d169",
+    "task.json": "f485ef89756010b299a8c54140d55c12d23d6bf7433ffefe61aee3f137100406"
+  },
+  "version": "2.0.2"
+}

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "inputs/approved_policy.md": "bd9b2269cdd23878c7fd9ddd6660d8760693332d6262bb1132b6c65a7eca9414",
+    "inputs/archive_2025.md": "65f9414aa1ce478b14ca582a1462643f1f66a36b5cc220434fdd7a379736d77a",
+    "inputs/experiments.xlsx": "46a7bc75c9993b2592c228578dd38305462b709d5762c82992b0d77817498892",
+    "inputs/format_guide.md": "a2052f1c040cd2816ead6e1c19de844068276ed96fa7e62a9cd9badeee31a36c",
+    "inputs/review_notes.md": "38287bf6610bf218e09c1a2da88b5c65c779af105a089835064fdb6ad98755ba",
+    "oracle.json": "f792f9cafc9cfbfcbc7b09738a12058f9cc80f7a1bc753e654a57d582c8bbd5d",
+    "reference_plan.json": "e7a8c89054964d2e7f15f2f3188d76a4bc2c8df3ebb372591c79970cbdcfb696",
+    "task.json": "049245604c2d38fefa4c383416e5244f1f58ce684c3bfe109897472a2d38c0d9"
+  },
+  "version": "2.0.2"
+}

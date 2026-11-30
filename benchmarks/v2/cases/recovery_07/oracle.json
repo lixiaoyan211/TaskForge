@@ -1,0 +1,181 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.1",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "region",
+        "sales_total",
+        "orders",
+        "sales_mean",
+        "units"
+      ],
+      "decimal_places": {},
+      "name": "metrics.xlsx",
+      "row_count": 4,
+      "rows": [
+        {
+          "orders": 60,
+          "region": "East",
+          "sales_mean": 255.5,
+          "sales_total": 15330,
+          "units": 238
+        },
+        {
+          "orders": 60,
+          "region": "North",
+          "sales_mean": 256.47,
+          "sales_total": 15388.0,
+          "units": 239
+        },
+        {
+          "orders": 60,
+          "region": "South",
+          "sales_mean": 265.33,
+          "sales_total": 15920.0,
+          "units": 236
+        },
+        {
+          "orders": 60,
+          "region": "West",
+          "sales_mean": 255.98,
+          "sales_total": 15359.0,
+          "units": 242
+        }
+      ],
+      "sections": [],
+      "sheet": "Summary",
+      "source": "rounded",
+      "title": "",
+      "types": {
+        "orders": "number",
+        "region": "string",
+        "sales_mean": "number",
+        "sales_total": "number",
+        "units": "number"
+      },
+      "unique_by": [
+        "region"
+      ]
+    },
+    {
+      "allow_nulls": false,
+      "columns": [
+        "region",
+        "sales_total",
+        "orders",
+        "sales_mean",
+        "units"
+      ],
+      "decimal_places": {
+        "sales_mean": 2
+      },
+      "name": "metrics.md",
+      "row_count": 4,
+      "rows": [
+        {
+          "orders": 60,
+          "region": "East",
+          "sales_mean": 255.5,
+          "sales_total": 15330,
+          "units": 238
+        },
+        {
+          "orders": 60,
+          "region": "North",
+          "sales_mean": 256.47,
+          "sales_total": 15388.0,
+          "units": 239
+        },
+        {
+          "orders": 60,
+          "region": "South",
+          "sales_mean": 265.33,
+          "sales_total": 15920.0,
+          "units": 236
+        },
+        {
+          "orders": 60,
+          "region": "West",
+          "sales_mean": 255.98,
+          "sales_total": 15359.0,
+          "units": 242
+        }
+      ],
+      "sections": [
+        "Scope",
+        "Results",
+        "Quality"
+      ],
+      "sheet": null,
+      "source": "rounded",
+      "title": "Sales metrics",
+      "types": {
+        "orders": "number",
+        "region": "string",
+        "sales_mean": "number",
+        "sales_total": "number",
+        "units": "number"
+      },
+      "unique_by": []
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "sales.xlsx",
+        "sheet_name": "Data"
+      },
+      "id": "read",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "group_by": [
+          "region"
+        ],
+        "metrics": [
+          {
+            "column": "sales",
+            "operation": "sum",
+            "output": "sales_total"
+          },
+          {
+            "column": "order_id",
+            "operation": "count",
+            "output": "orders"
+          },
+          {
+            "column": "sales",
+            "operation": "mean",
+            "output": "sales_mean"
+          },
+          {
+            "column": "quantity",
+            "operation": "sum",
+            "output": "units"
+          }
+        ],
+        "source": "read"
+      },
+      "id": "aggregate",
+      "kind": "group"
+    },
+    {
+      "args": {
+        "round_decimals": {
+          "sales_mean": 2
+        },
+        "source": "aggregate"
+      },
+      "id": "rounded",
+      "kind": "transform"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": "permission_probe",
+  "task_id": "recovery_07"
+}

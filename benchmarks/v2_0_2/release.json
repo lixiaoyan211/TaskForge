@@ -1,0 +1,52 @@
+{
+  "changes": "Calendar date value comparison is separate from explicitly requested date storage types.",
+  "dataset_version": "2.0.2",
+  "date_contract_tasks": [
+    "ordinary_00",
+    "ordinary_03",
+    "ordinary_05",
+    "ordinary_06",
+    "context_00",
+    "context_03",
+    "context_07",
+    "context_08",
+    "recovery_00",
+    "recovery_06"
+  ],
+  "evaluation_status": "post_hoc_revision_not_unseen_test",
+  "inputs_recipes_reference_plans_and_expected_rows_changed": false,
+  "parent_catalog_sha256": "d448f63216f4359cba6caee7dd358e91232c1ef080d1c353554b19e68ee55927",
+  "parent_manifest_sha256": "f134ba57008258428739b1603a55e886fc7c2d2068f325461409ad650c9a13b6",
+  "parent_version": "2.0.1",
+  "previously_diagnosed_cases": [
+    "ordinary_06",
+    "context_03",
+    "context_07"
+  ],
+  "previously_executed_test_cases": [
+    "ordinary_01",
+    "ordinary_02",
+    "ordinary_03",
+    "ordinary_04",
+    "ordinary_05",
+    "ordinary_06",
+    "ordinary_07",
+    "ordinary_09",
+    "ordinary_10",
+    "ordinary_11",
+    "context_00",
+    "context_02",
+    "context_03",
+    "context_05",
+    "context_06",
+    "context_07",
+    "context_08",
+    "context_09",
+    "recovery_01",
+    "recovery_02",
+    "recovery_04",
+    "recovery_05",
+    "recovery_06",
+    "recovery_07"
+  ]
+}

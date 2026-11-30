@@ -1,0 +1,57 @@
+{
+  "goal": "Clean employees.csv: fill missing salary with 0, missing department with Unknown, keep first row per employee_id. Keep all four columns in original order. Deliver employees_clean.xlsx sheet Employees.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/employees.csv"
+      },
+      "depends_on": [],
+      "description": "read read",
+      "step_id": "read",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "read"
+        },
+        "drop_duplicates": true,
+        "duplicate_subset": [
+          "employee_id"
+        ],
+        "fill_nulls": {
+          "department": "Unknown",
+          "salary": 0
+        }
+      },
+      "depends_on": [
+        "read"
+      ],
+      "description": "clean clean",
+      "step_id": "clean",
+      "tool": "clean_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "clean"
+        },
+        "name": "employees_clean.xlsx",
+        "sheet_name": "Employees"
+      },
+      "depends_on": [
+        "clean"
+      ],
+      "description": "Deliver employees_clean.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "employees_clean.xlsx"
+    ]
+  }
+}

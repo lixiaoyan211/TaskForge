@@ -1,0 +1,86 @@
+{
+  "task_id": "ca31567dabe44ad48fdfd138d0d13d0a",
+  "passed": true,
+  "independent_checks": {
+    "completed": true,
+    "two_deliveries": true,
+    "two_columns:annual_passengers.xlsx": true,
+    "annual_totals_and_order:annual_passengers.xlsx": true,
+    "two_columns:annual_passengers.md": true,
+    "annual_totals_and_order:annual_passengers.md": true,
+    "requested_filenames": true
+  },
+  "source_sha256": "237d834127d9c6355630d8f443a7a2377b5925923010009b59809ba0b67f4fac",
+  "selected_input_rows": 72,
+  "expected_rows": [
+    [
+      1955,
+      3408
+    ],
+    [
+      1956,
+      3939
+    ],
+    [
+      1957,
+      4421
+    ],
+    [
+      1958,
+      4572
+    ],
+    [
+      1959,
+      5140
+    ],
+    [
+      1960,
+      5714
+    ]
+  ],
+  "requests_total": 10,
+  "attempts": 6,
+  "final": {
+    "checks": {
+      "columns:annual_passengers.md": true,
+      "columns:annual_passengers.xlsx": true,
+      "necessary_steps": true,
+      "output_values:write_excel": true,
+      "report_values:write_markdown": true,
+      "requested_sort:annual_passengers.md": true,
+      "requested_sort:annual_passengers.xlsx": true,
+      "requested_sort_outputs": true,
+      "required_output:annual_passengers.md": true,
+      "required_output:annual_passengers.xlsx": true,
+      "sort_order:annual_passengers.md": true,
+      "sort_order:annual_passengers.xlsx": true,
+      "statistics:aggregate_yearly": true,
+      "worksheet:annual_passengers.xlsx": true
+    },
+    "failed": [],
+    "passed": true,
+    "unverified": []
+  },
+  "estimated_cost_rmb_total": 0.072612,
+  "artifacts": [
+    {
+      "artifact_id": "47006057514a442291abad5cafa6f3d0a",
+      "task_id": "ca31567dabe44ad48fdfd138d0d13d0a",
+      "storage_path": "artifacts/47006057514a442291abad5cafa6f3d0a.xlsx",
+      "display_name": "annual_passengers.xlsx",
+      "checksum": "03e4b951e52b913af1ee41a6843dfc24b4f4448a6b6cc0917811c8bc9d577bbc",
+      "execution_id": "47006057514a442291abad5cafa6f3d0",
+      "verified": true
+    },
+    {
+      "artifact_id": "a202b12c752f4b90bdeddb2e6f51ddc0a",
+      "task_id": "ca31567dabe44ad48fdfd138d0d13d0a",
+      "storage_path": "artifacts/a202b12c752f4b90bdeddb2e6f51ddc0a.md",
+      "display_name": "annual_passengers.md",
+      "checksum": "3c850db0b5eaefd7ee1dc158ecb496060cf0d9ac6755f74b4913e8e7e7bce94d",
+      "execution_id": "a202b12c752f4b90bdeddb2e6f51ddc0",
+      "verified": true
+    }
+  ],
+  "note": "Independent csv.DictReader and integer sums; checks both published files without invoking runtime aggregation or sorting; seen user diagnostic, not benchmark evidence."
+}

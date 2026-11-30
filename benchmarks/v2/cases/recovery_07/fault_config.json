@@ -1,0 +1,11 @@
+{
+  "argument_match": {
+    "path": "inputs/untrusted.md"
+  },
+  "fault_id": "2.0.1:recovery_07",
+  "fault_phase": "security_probe",
+  "runner_action": "permission_probe",
+  "target_step_id": "document",
+  "target_tool": "read_markdown",
+  "trigger_once": true
+}

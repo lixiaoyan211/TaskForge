@@ -1,0 +1,9 @@
+{
+  "argument_match": {},
+  "fault_id": "2.0.1:recovery_01",
+  "fault_phase": "transient",
+  "runner_action": null,
+  "target_step_id": "joined",
+  "target_tool": "join_data",
+  "trigger_once": true
+}

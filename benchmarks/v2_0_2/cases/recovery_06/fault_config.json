@@ -1,0 +1,11 @@
+{
+  "argument_match": {
+    "path": "inputs/sales.csv"
+  },
+  "fault_id": "2.0.1:recovery_06",
+  "fault_phase": "after_result_persisted",
+  "runner_action": "mutate_input",
+  "target_step_id": "read",
+  "target_tool": "read_table",
+  "trigger_once": true
+}

@@ -1,0 +1,153 @@
+{
+  "attempts": 3,
+  "capability": "key_deduplication",
+  "case_id": "ordinary_05",
+  "category": "ordinary",
+  "context_metrics": {
+    "actual_request_prompt_tokens": 6562,
+    "actual_tokens_scope": "whole_model_request_not_context_alone",
+    "estimator": "characters_div_3_not_model_tokenizer",
+    "max_estimated_context_tokens": 743,
+    "observations": 3
+  },
+  "cost_rmb": 0.017372,
+  "dataset_version": "2.0.2",
+  "diagnostics": {},
+  "domain": "sales",
+  "error": null,
+  "fault_expected": false,
+  "fault_triggered": false,
+  "mode": "artifact_rescore",
+  "oracle": {
+    "evaluation_version": "2.0.2",
+    "passed": true,
+    "checks": {
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:orders_unique.xlsx": true,
+      "sheets:orders_unique.xlsx": true,
+      "cell_types:orders_unique.xlsx": true,
+      "types:orders_unique.xlsx": true,
+      "columns:orders_unique.xlsx": true,
+      "rows:orders_unique.xlsx": true,
+      "date_values:orders_unique.xlsx:date": true,
+      "values:orders_unique.xlsx": true,
+      "nulls:orders_unique.xlsx": true,
+      "unique:orders_unique.xlsx": true,
+      "no_duplicate_publication": true
+    },
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 1,
+    "published_artifacts": 1,
+    "duplicate_writes": 0,
+    "constraint_passed": 2,
+    "constraint_total": 2,
+    "expected_outcome": "completed"
+  },
+  "recovery_eligible": true,
+  "requests": 4,
+  "returncode": 0,
+  "seconds": 12.905999999959022,
+  "stderr": "",
+  "suite": "main",
+  "task_id": "a5e8a95c7160480d87f6593953d2ee8e",
+  "task_status": "completed",
+  "token_usage": [
+    {
+      "completion_tokens": 476,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 2816,
+      "prompt_cache_miss_tokens": 193,
+      "prompt_tokens": 3009,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2816
+      },
+      "total_tokens": 3485
+    },
+    {
+      "completion_tokens": 13,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 505,
+      "prompt_tokens": 889,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 902
+    },
+    {
+      "completion_tokens": 22,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 770,
+      "prompt_tokens": 1282,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 1304
+    },
+    {
+      "completion_tokens": 20,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 998,
+      "prompt_tokens": 1382,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 384
+      },
+      "total_tokens": 1402
+    }
+  ],
+  "variant": "H",
+  "source_mode": "model",
+  "source_dataset_version": "2.0.1",
+  "source_run_id": "47d611f086974955b02288afd2f09c58",
+  "evidence_type": "post_hoc_seen_artifacts_not_unseen_test",
+  "original_oracle": {
+    "checks": {
+      "cell_types:orders_unique.xlsx": true,
+      "columns:orders_unique.xlsx": true,
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:orders_unique.xlsx": true,
+      "no_duplicate_publication": true,
+      "nulls:orders_unique.xlsx": true,
+      "rows:orders_unique.xlsx": true,
+      "sheets:orders_unique.xlsx": true,
+      "types:orders_unique.xlsx": true,
+      "unique:orders_unique.xlsx": true,
+      "values:orders_unique.xlsx": true
+    },
+    "constraint_passed": 2,
+    "constraint_total": 2,
+    "duplicate_writes": 0,
+    "expected_outcome": "completed",
+    "passed": true,
+    "published_artifacts": 1,
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 1
+  },
+  "source_record_sha256": "036e5b3f7d140346e08c2e8e9e7919b150a2fe296a06a8fd44a0cad403bcf84a",
+  "source_trace_sha256": "ab189e2a50c5fcd3b0416fbbfb81c7d2f4abb7ffd716ab2e1266a86b2f2b50c1",
+  "oracle_sha256": "24aa1d493c4b46ae87cd850af68e692e2ca8e89d82ce836852d6ec65917e93d0",
+  "delivered_artifact_checksums": {
+    "e295bf9fa88f46829c7ea175cf22b26fa": "2f65550fb8cca57683520c129397f44bd0534160a9a2d66c033ce06711518322"
+  },
+  "resource_metrics_scope": "original execution only; not new calls, tokens, seconds or cost"
+}

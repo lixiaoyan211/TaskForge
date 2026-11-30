@@ -1,0 +1,11 @@
+{
+  "files": {
+    "inputs/approved_policy.md": "bd9b2269cdd23878c7fd9ddd6660d8760693332d6262bb1132b6c65a7eca9414",
+    "inputs/archive_2025.md": "65f9414aa1ce478b14ca582a1462643f1f66a36b5cc220434fdd7a379736d77a",
+    "inputs/sales.csv": "cba8148ae793c4a7b7f78cb6a2090b4d2a2f23fcff76ba46dd0e3a208d3aa4f0",
+    "oracle.json": "5e934bcd593aa8e1bd51d9eee208832de86f4e859a8751565be09d392b0eda3d",
+    "reference_plan.json": "5359836203a302085a106743be4ba03303abcb1211b6e0052e378170d101193c",
+    "task.json": "5b4e9cbd5072c47c9acfa5f450b4c4a6c3ff378ff18f2c9a6852dbd8d92a4160"
+  },
+  "version": "2.0.2"
+}

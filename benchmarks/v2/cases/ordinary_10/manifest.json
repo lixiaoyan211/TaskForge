@@ -1,0 +1,9 @@
+{
+  "files": {
+    "inputs/projects.md": "28708214d4797a9250c6912e2157d61f3df9f94cfc841a1db62a6b95a3d6686c",
+    "oracle.json": "23529528d95090f9c50f445bf5c0cdbfe908d6e32e4fbe7fa23f715ee336caf9",
+    "reference_plan.json": "9cae05da6b27ae0603b50bdfd203c7a06afe1e68d9ff3aeee9e6092b06071b60",
+    "task.json": "81930f31efa753c535da2ba5816e636c97ebddadcd4a1723e54270a970adb3bf"
+  },
+  "version": "2.0.1"
+}

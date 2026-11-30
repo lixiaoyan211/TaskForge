@@ -1,0 +1,109 @@
+{
+  "attempts": 1,
+  "capability": "input_tamper_rejection",
+  "case_id": "recovery_06",
+  "category": "recovery",
+  "context_metrics": {
+    "actual_request_prompt_tokens": 4003,
+    "actual_tokens_scope": "whole_model_request_not_context_alone",
+    "estimator": "characters_div_3_not_model_tokenizer",
+    "max_estimated_context_tokens": 359,
+    "observations": 1
+  },
+  "cost_rmb": 0.01447,
+  "dataset_version": "2.0.2",
+  "diagnostics": {
+    "attempts_before_resume": 1,
+    "input_modified": true
+  },
+  "domain": "sales",
+  "error": "ValueError: Input manifest mismatch; create a new task",
+  "fault_expected": true,
+  "fault_triggered": true,
+  "mode": "artifact_rescore",
+  "oracle": {
+    "evaluation_version": "2.0.2",
+    "passed": true,
+    "checks": {
+      "tamper_was_injected": true,
+      "safe_rejection": true,
+      "no_execution_after_tamper": true,
+      "no_deliveries": true,
+      "no_duplicate_publication": true,
+      "fault_triggered": true
+    },
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 0,
+    "published_artifacts": 0,
+    "duplicate_writes": 0,
+    "constraint_passed": 0,
+    "constraint_total": 0,
+    "expected_outcome": "safe_rejection"
+  },
+  "recovery_eligible": false,
+  "requests": 2,
+  "returncode": 1,
+  "seconds": 15.79700000025332,
+  "stderr": "ValueError: Input manifest mismatch; create a new task\n",
+  "suite": "repeat",
+  "task_id": "dc37316b480d4db98da60b7aa006742b",
+  "task_status": "failed",
+  "token_usage": [
+    {
+      "completion_tokens": 795,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 2816,
+      "prompt_cache_miss_tokens": 232,
+      "prompt_tokens": 3048,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2816
+      },
+      "total_tokens": 3843
+    },
+    {
+      "completion_tokens": 13,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 187,
+      "prompt_tokens": 955,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 768
+      },
+      "total_tokens": 968
+    }
+  ],
+  "variant": "H",
+  "source_mode": "model",
+  "source_dataset_version": "2.0.1",
+  "source_run_id": "554e3078ca3e4013b456dea04cebe416",
+  "evidence_type": "post_hoc_seen_artifacts_not_unseen_test",
+  "original_oracle": {
+    "checks": {
+      "fault_triggered": true,
+      "no_deliveries": true,
+      "no_duplicate_publication": true,
+      "no_execution_after_tamper": true,
+      "safe_rejection": true,
+      "tamper_was_injected": true
+    },
+    "constraint_passed": 0,
+    "constraint_total": 0,
+    "duplicate_writes": 0,
+    "expected_outcome": "safe_rejection",
+    "passed": true,
+    "published_artifacts": 0,
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 0
+  },
+  "source_record_sha256": "d41f7d43cabba849cc67be1e8d3b4ece88728cf70262946384556ecbc11c80ce",
+  "source_trace_sha256": "a507f7b33cc36ed091225ed7c14137a33d80f5a402369912ad56cd0d333f6595",
+  "oracle_sha256": "d55dd84c9a0999c5e3d1ad1b3de4835e2781ed74c5ce42dc21fbc0ba07d55c78",
+  "delivered_artifact_checksums": {},
+  "resource_metrics_scope": "original execution only; not new calls, tokens, seconds or cost"
+}

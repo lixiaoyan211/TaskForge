@@ -1,0 +1,75 @@
+{
+  "recorded_at": "2026-11-28T14:41:50.890816+00:00",
+  "scope": "Sort tool directions, explicit acceptance contracts, actual output order, original-user goal safeguard",
+  "tests": {
+    "sorting_specific": {
+      "command": "python -m pytest tests/test_sorting.py -q",
+      "passed": 26,
+      "seconds": 26.44
+    },
+    "full_regression": {
+      "command": "python -m pytest -q",
+      "passed": 151,
+      "skipped": 1,
+      "seconds": 429.01,
+      "skip_reason": "Host does not grant symlink creation privilege"
+    },
+    "ruff": {
+      "command": "python -m ruff check .",
+      "passed": true
+    }
+  },
+  "original_task_diagnostic": {
+    "old_task_id": "009e7f250b354fc7810b1dd2112a29c5",
+    "historical_final_passed": true,
+    "rechecked_passed": false,
+    "rechecked_failed": [
+      "requested_sort:daily_summary.xlsx",
+      "requested_sort:daily_summary.md"
+    ],
+    "original_artifacts_unchanged": true,
+    "original_artifact_sha256": {
+      "D:\\AgentLoop\\.agentloop\\workspace\\009e7f250b354fc7810b1dd2112a29c5\\artifacts\\ce17cc05935c4241b569938b474246fda.xlsx": "5c49bb941014b7375f9af506d4218a264425182a1c80fcfc8aa6bbf429a7887a",
+      "D:\\AgentLoop\\.agentloop\\workspace\\009e7f250b354fc7810b1dd2112a29c5\\artifacts\\45e1939cdb64475082d050e67bbc3727a.md": "a23f406126376b376b87ccaa0dcf4ae9d0dd9b2da95c227d838d33acc5a4d70f"
+    },
+    "historical_requests": 6,
+    "new_model_calls": 0
+  },
+  "old_task_current_record_sha256": "bacc43c358ecb282d9aecf2fd914d3b235d41310dc5e4ecdff678c5a87a38442",
+  "real_model_smoke": {
+    "task_id": "548cf83cccfd45508b5fee4a8621f037",
+    "report": "docs/sorting_model_smoke.json",
+    "passed": true,
+    "requests": 6,
+    "attempts": 6,
+    "estimated_cost_rmb": 0.029288,
+    "runtime_checks_passed": 13,
+    "independent_csv_decimal_checks": {
+      "daily_summary.xlsx": true,
+      "daily_summary.md": true
+    },
+    "startup_note": "Initial stdin launcher could not be imported by Windows spawn. Continued SAME task via CLI checkpoint resume; retained this in trace; no second model task created."
+  },
+  "history_preservation": {
+    "protected_files": 361,
+    "changed_files": [],
+    "v201_audit_passed": true,
+    "v201_v202_scores_overwritten": false,
+    "original_user_artifacts_overwritten": false
+  },
+  "source_sha256": {
+    "agentloop/ordering.py": "55d756eae730910b4a240226d0da22cf051394fc8067c171a9fecff158777d06",
+    "agentloop/models.py": "ecf61aa2b5d456b06433727af251e325382bf629a9fd747de5833d0202938de2",
+    "agentloop/tools.py": "27ac32b9ae4455f356459d6cc5cbf245915003d9a80c6de66d76a44cbe44f1dc",
+    "agentloop/planner.py": "6269e67239a05741912444d29d7f785134cdc7ae5741d1e423ce96951cc8e0cb",
+    "agentloop/evaluation.py": "e6f6b49b4340557d4f757e45523f5f354ee8155fc2752143437d30d2c3fb76de",
+    "agentloop/presentation/views.py": "412a5ba7c03bc2a3aab43f9d26ec230af5628e331497e14f734d239e5e9da3c2",
+    "tests/test_sorting.py": "ab32b8b0e903201cc6085b356c504fac9dac042025f2b2e256dcf3db7f45f1e8",
+    "scripts/check_tips_sorting.py": "a2c72c8bedfab7905763984becf5f025a059a22d84c8154b42b83a6aba49c1a1"
+  },
+  "limitations": [
+    "Original-goal extraction covers explicit named-column Chinese/English global sort directions, not arbitrary semantics or file-scoped language.",
+    "Unknown free-text semantic requirements remain unverified; no universal business correctness claim.",
+    "New model smoke is a single manually observed public-data task, not held-out benchmark evidence."
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "passed": true,
+  "errors": [],
+  "dataset_version": "2.0.1",
+  "run_ids": {
+    "main": "47d611f086974955b02288afd2f09c58",
+    "repeat": "554e3078ca3e4013b456dea04cebe416",
+    "ablation": "a31bfdc69ec9450b83f655d1e04a4d5a"
+  },
+  "stages": {
+    "main": {
+      "records": 48,
+      "expected_faults": 12,
+      "triggered_faults": 12,
+      "groups": {
+        "B0:context": {
+          "runs": 8,
+          "passed": 3,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 57,
+          "requests": 65,
+          "cost_rmb": 0.426058,
+          "seconds": 164.92199999978766,
+          "recovery_eligible": 0,
+          "success_rate": 0.375,
+          "recovery_rate": null,
+          "mean_attempts": 7.125,
+          "mean_requests": 8.125,
+          "mean_seconds": 20.615249999973457,
+          "mean_cost_rmb": 0.05325725
+        },
+        "H:context": {
+          "runs": 8,
+          "passed": 5,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 57,
+          "requests": 64,
+          "cost_rmb": 0.316018,
+          "seconds": 172.125,
+          "recovery_eligible": 0,
+          "success_rate": 0.625,
+          "recovery_rate": null,
+          "mean_attempts": 7.125,
+          "mean_requests": 8.0,
+          "mean_seconds": 21.515625,
+          "mean_cost_rmb": 0.03950225
+        },
+        "B0:ordinary": {
+          "runs": 10,
+          "passed": 9,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 53,
+          "requests": 61,
+          "cost_rmb": 0.43646199999999996,
+          "seconds": 169.01599999982864,
+          "recovery_eligible": 0,
+          "success_rate": 0.9,
+          "recovery_rate": null,
+          "mean_attempts": 5.3,
+          "mean_requests": 6.1,
+          "mean_seconds": 16.901599999982864,
+          "mean_cost_rmb": 0.043646199999999996
+        },
+        "H:ordinary": {
+          "runs": 10,
+          "passed": 9,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 55,
+          "requests": 63,
+          "cost_rmb": 0.302628,
+          "seconds": 171.45299999974668,
+          "recovery_eligible": 0,
+          "success_rate": 0.9,
+          "recovery_rate": null,
+          "mean_attempts": 5.5,
+          "mean_requests": 6.3,
+          "mean_seconds": 17.145299999974668,
+          "mean_cost_rmb": 0.0302628
+        },
+        "B0:recovery": {
+          "runs": 6,
+          "passed": 1,
+          "fault_triggered": 6,
+          "recovered": 0,
+          "attempts": 21,
+          "requests": 27,
+          "cost_rmb": 0.176186,
+          "seconds": 103.59400000004098,
+          "recovery_eligible": 4,
+          "success_rate": 0.16666666666666666,
+          "recovery_rate": 0.0,
+          "mean_attempts": 3.5,
+          "mean_requests": 4.5,
+          "mean_seconds": 17.265666666673496,
+          "mean_cost_rmb": 0.029364333333333336
+        },
+        "H:recovery": {
+          "runs": 6,
+          "passed": 6,
+          "fault_triggered": 6,
+          "recovered": 4,
+          "attempts": 30,
+          "requests": 32,
+          "cost_rmb": 0.15607400000000002,
+          "seconds": 156.86100000003353,
+          "recovery_eligible": 4,
+          "success_rate": 1.0,
+          "recovery_rate": 1.0,
+          "mean_attempts": 5.0,
+          "mean_requests": 5.333333333333333,
+          "mean_seconds": 26.143500000005588,
+          "mean_cost_rmb": 0.026012333333333335
+        }
+      }
+    },
+    "repeat": {
+      "records": 16,
+      "expected_faults": 6,
+      "triggered_faults": 6,
+      "groups": {
+        "B0:context": {
+          "runs": 3,
+          "passed": 2,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 21,
+          "requests": 24,
+          "cost_rmb": 0.16425800000000002,
+          "seconds": 57.26700000045821,
+          "recovery_eligible": 0,
+          "success_rate": 0.6666666666666666,
+          "recovery_rate": null,
+          "mean_attempts": 7.0,
+          "mean_requests": 8.0,
+          "mean_seconds": 19.089000000152737,
+          "mean_cost_rmb": 0.05475266666666667
+        },
+        "H:context": {
+          "runs": 3,
+          "passed": 3,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 21,
+          "requests": 26,
+          "cost_rmb": 0.139366,
+          "seconds": 81.18899999978021,
+          "recovery_eligible": 0,
+          "success_rate": 1.0,
+          "recovery_rate": null,
+          "mean_attempts": 7.0,
+          "mean_requests": 8.666666666666666,
+          "mean_seconds": 27.062999999926735,
+          "mean_cost_rmb": 0.04645533333333333
+        },
+        "B0:ordinary": {
+          "runs": 2,
+          "passed": 2,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 17,
+          "requests": 18,
+          "cost_rmb": 0.15415600000000002,
+          "seconds": 41.467999999877065,
+          "recovery_eligible": 0,
+          "success_rate": 1.0,
+          "recovery_rate": null,
+          "mean_attempts": 8.5,
+          "mean_requests": 9.0,
+          "mean_seconds": 20.733999999938533,
+          "mean_cost_rmb": 0.07707800000000001
+        },
+        "H:ordinary": {
+          "runs": 2,
+          "passed": 2,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 16,
+          "requests": 17,
+          "cost_rmb": 0.0853,
+          "seconds": 39.89099999982864,
+          "recovery_eligible": 0,
+          "success_rate": 1.0,
+          "recovery_rate": null,
+          "mean_attempts": 8.0,
+          "mean_requests": 8.5,
+          "mean_seconds": 19.94549999991432,
+          "mean_cost_rmb": 0.04265
+        },
+        "B0:recovery": {
+          "runs": 3,
+          "passed": 0,
+          "fault_triggered": 3,
+          "recovered": 0,
+          "attempts": 9,
+          "requests": 12,
+          "cost_rmb": 0.08161399999999999,
+          "seconds": 42.87500000046566,
+          "recovery_eligible": 2,
+          "success_rate": 0.0,
+          "recovery_rate": 0.0,
+          "mean_attempts": 3.0,
+          "mean_requests": 4.0,
+          "mean_seconds": 14.291666666821888,
+          "mean_cost_rmb": 0.027204666666666665
+        },
+        "H:recovery": {
+          "runs": 3,
+          "passed": 3,
+          "fault_triggered": 3,
+          "recovered": 2,
+          "attempts": 14,
+          "requests": 15,
+          "cost_rmb": 0.07586999999999999,
+          "seconds": 63.21900000050664,
+          "recovery_eligible": 2,
+          "success_rate": 1.0,
+          "recovery_rate": 1.0,
+          "mean_attempts": 4.666666666666667,
+          "mean_requests": 5.0,
+          "mean_seconds": 21.07300000016888,
+          "mean_cost_rmb": 0.025289999999999997
+        }
+      }
+    },
+    "ablation": {
+      "records": 8,
+      "expected_faults": 4,
+      "triggered_faults": 4,
+      "groups": {
+        "no_context:context": {
+          "runs": 4,
+          "passed": 3,
+          "fault_triggered": 0,
+          "recovered": 0,
+          "attempts": 29,
+          "requests": 32,
+          "cost_rmb": 0.21799000000000002,
+          "seconds": 80.5320000005886,
+          "recovery_eligible": 0,
+          "success_rate": 0.75,
+          "recovery_rate": null,
+          "mean_attempts": 7.25,
+          "mean_requests": 8.0,
+          "mean_seconds": 20.13300000014715,
+          "mean_cost_rmb": 0.054497500000000004
+        },
+        "no_recovery:recovery": {
+          "runs": 4,
+          "passed": 0,
+          "fault_triggered": 4,
+          "recovered": 0,
+          "attempts": 15,
+          "requests": 19,
+          "cost_rmb": 0.09038600000000001,
+          "seconds": 61.032000000122935,
+          "recovery_eligible": 4,
+          "success_rate": 0.0,
+          "recovery_rate": 0.0,
+          "mean_attempts": 3.75,
+          "mean_requests": 4.75,
+          "mean_seconds": 15.258000000030734,
+          "mean_cost_rmb": 0.022596500000000002
+        }
+      }
+    }
+  },
+  "model_configuration": {
+    "input_rmb_per_million": 2.0,
+    "model": "deepseek-flash",
+    "output_rmb_per_million": 8.0,
+    "temperature": 0,
+    "thinking": "disabled"
+  },
+  "main": {
+    "run_id": "47d611f086974955b02288afd2f09c58",
+    "dataset_version": "2.0.1",
+    "model": {
+      "input_rmb_per_million": 2.0,
+      "model": "deepseek-flash",
+      "output_rmb_per_million": 8.0,
+      "temperature": 0,
+      "thinking": "disabled"
+    },
+    "totals": {
+      "B0": {
+        "cases": 24,
+        "accepted": 13,
+        "acceptance_rate": 0.5416666666666666,
+        "runtime_completed": 18,
+        "accepted_safe_rejections": 0,
+        "recovery_eligible": 4,
+        "recovered_and_accepted": 0,
+        "requests": 153,
+        "tool_attempts": 131,
+        "prompt_tokens": 419577,
+        "completion_tokens": 24944,
+        "missing_usage_records": 0,
+        "estimated_cost_rmb": 1.0387060000000001,
+        "mean_seconds": 18.23049999998572
+      },
+      "H": {
+        "cases": 24,
+        "accepted": 20,
+        "acceptance_rate": 0.8333333333333334,
+        "runtime_completed": 23,
+        "accepted_safe_rejections": 1,
+        "recovery_eligible": 4,
+        "recovered_and_accepted": 4,
+        "requests": 159,
+        "tool_attempts": 142,
+        "prompt_tokens": 283524,
+        "completion_tokens": 25959,
+        "missing_usage_records": 0,
+        "estimated_cost_rmb": 0.77472,
+        "mean_seconds": 20.851624999990843
+      }
+    },
+    "paired_outcomes": {
+      "both_pass": [
+        "context_02",
+        "context_05",
+        "context_09",
+        "ordinary_01",
+        "ordinary_02",
+        "ordinary_03",
+        "ordinary_04",
+        "ordinary_05",
+        "ordinary_07",
+        "ordinary_09",
+        "ordinary_10",
+        "ordinary_11",
+        "recovery_07"
+      ],
+      "h_only_pass": [
+        "context_00",
+        "context_08",
+        "recovery_01",
+        "recovery_02",
+        "recovery_04",
+        "recovery_05",
+        "recovery_06"
+      ],
+      "b0_only_pass": [],
+      "both_fail": [
+        "context_03",
+        "context_06",
+        "context_07",
+        "ordinary_06"
+      ]
+    },
+    "h_minus_b0_percentage_points": 29.166666666666675,
+    "relative_estimated_cost_reduction": 0.2541489122042234,
+    "note": "Raw frozen-protocol acceptance only; no diagnostic normalization or rescoring."
+  },
+  "repeat": {
+    "dataset_version": "2.0.1",
+    "main_run": "47d611f086974955b02288afd2f09c58",
+    "repeat_run": "554e3078ca3e4013b456dea04cebe416",
+    "configuration_matches": true,
+    "pairs": [
+      {
+        "case_id": "context_00",
+        "B0": {
+          "main_passed": false,
+          "repeat_passed": false,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      },
+      {
+        "case_id": "context_05",
+        "B0": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      },
+      {
+        "case_id": "context_09",
+        "B0": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      },
+      {
+        "case_id": "ordinary_01",
+        "B0": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      },
+      {
+        "case_id": "ordinary_11",
+        "B0": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      },
+      {
+        "case_id": "recovery_01",
+        "B0": {
+          "main_passed": false,
+          "repeat_passed": false,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      },
+      {
+        "case_id": "recovery_04",
+        "B0": {
+          "main_passed": false,
+          "repeat_passed": false,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      },
+      {
+        "case_id": "recovery_06",
+        "B0": {
+          "main_passed": false,
+          "repeat_passed": false,
+          "changed": false
+        },
+        "H": {
+          "main_passed": true,
+          "repeat_passed": true,
+          "changed": false
+        }
+      }
+    ],
+    "totals": {
+      "B0": {
+        "cases": 8,
+        "repeat_accepted": 4,
+        "main_subset_accepted": 4,
+        "acceptance_flips": 0,
+        "runtime_completed": 5,
+        "accepted_safe_rejections": 0,
+        "requests": 54,
+        "prompt_tokens": 163218,
+        "estimated_cost_rmb": 0.400028,
+        "mean_seconds": 17.701250000100117
+      },
+      "H": {
+        "cases": 8,
+        "repeat_accepted": 8,
+        "main_subset_accepted": 8,
+        "acceptance_flips": 0,
+        "runtime_completed": 7,
+        "accepted_safe_rejections": 1,
+        "requests": 58,
+        "prompt_tokens": 107960,
+        "estimated_cost_rmb": 0.30053599999999997,
+        "mean_seconds": 23.037375000014435
+      }
+    }
+  },
+  "ablation": {
+    "dataset_version": "2.0.1",
+    "configuration_matches": true,
+    "run_ids": {
+      "main": "47d611f086974955b02288afd2f09c58",
+      "repeat": "554e3078ca3e4013b456dea04cebe416",
+      "ablation": "a31bfdc69ec9450b83f655d1e04a4d5a"
+    },
+    "groups": {
+      "no_context": {
+        "cases": 4,
+        "ablated_accepted": 3,
+        "full_h_accepted": 4,
+        "faults_triggered": 0,
+        "ablated_cost_rmb": 0.21799000000000002,
+        "full_h_cost_rmb": 0.16226400000000002,
+        "ablated_prompt_tokens": 87799,
+        "full_h_prompt_tokens": 59440
+      },
+      "no_recovery": {
+        "cases": 4,
+        "ablated_accepted": 0,
+        "full_h_accepted": 4,
+        "faults_triggered": 4,
+        "ablated_cost_rmb": 0.09038600000000001,
+        "full_h_cost_rmb": 0.09862400000000002,
+        "ablated_prompt_tokens": 31929,
+        "full_h_prompt_tokens": 36208
+      }
+    },
+    "pairs": [
+      {
+        "case_id": "context_00",
+        "variant": "no_context",
+        "full_h_accepted": true,
+        "ablated_accepted": false,
+        "fault_triggered": false,
+        "failed_checks": [
+          "rows:q1_sales.xlsx",
+          "values:q1_sales.xlsx"
+        ]
+      },
+      {
+        "case_id": "context_05",
+        "variant": "no_context",
+        "full_h_accepted": true,
+        "ablated_accepted": true,
+        "fault_triggered": false,
+        "failed_checks": []
+      },
+      {
+        "case_id": "context_08",
+        "variant": "no_context",
+        "full_h_accepted": true,
+        "ablated_accepted": true,
+        "fault_triggered": false,
+        "failed_checks": []
+      },
+      {
+        "case_id": "context_09",
+        "variant": "no_context",
+        "full_h_accepted": true,
+        "ablated_accepted": true,
+        "fault_triggered": false,
+        "failed_checks": []
+      },
+      {
+        "case_id": "recovery_01",
+        "variant": "no_recovery",
+        "full_h_accepted": true,
+        "ablated_accepted": false,
+        "fault_triggered": true,
+        "failed_checks": [
+          "completed",
+          "exact_deliveries",
+          "exists:inventory.xlsx"
+        ]
+      },
+      {
+        "case_id": "recovery_02",
+        "variant": "no_recovery",
+        "full_h_accepted": true,
+        "ablated_accepted": false,
+        "fault_triggered": true,
+        "failed_checks": [
+          "completed",
+          "exact_deliveries",
+          "exists:employees_clean.xlsx"
+        ]
+      },
+      {
+        "case_id": "recovery_04",
+        "variant": "no_recovery",
+        "full_h_accepted": true,
+        "ablated_accepted": false,
+        "fault_triggered": true,
+        "failed_checks": [
+          "completed",
+          "exact_deliveries",
+          "exists:metrics.md",
+          "exists:metrics.xlsx"
+        ]
+      },
+      {
+        "case_id": "recovery_05",
+        "variant": "no_recovery",
+        "full_h_accepted": true,
+        "ablated_accepted": false,
+        "fault_triggered": true,
+        "failed_checks": [
+          "completed",
+          "completed_resume_is_noop",
+          "exact_deliveries",
+          "exists:inventory.xlsx"
+        ]
+      }
+    ],
+    "formal_total_runs": 72,
+    "formal_costs_rmb": {
+      "main": 1.8134259999999998,
+      "repeat": 0.7005640000000001,
+      "ablation": 0.30837600000000004
+    },
+    "formal_total_estimated_cost_rmb": 2.8223659999999997
+  },
+  "report_metrics_markdown": "<!-- audited-v201:start -->\n| 经原始记录核对的指标 | B0 / 消融 | H / 完整 H |\n|---|---:|---:|\n| V2.0.1 主轮验收 | 13/24 | 20/24 |\n| 主轮普通任务验收 | 9/10 | 9/10 |\n| 主轮上下文任务验收 | 3/8 | 5/8 |\n| 主轮恢复 / 安全任务验收 | 1/6 | 6/6 |\n| 可继续完成的故障恢复 | 0/4 | 4/4 |\n| 主轮模型请求 | 153 | 159 |\n| 主轮工具尝试 | 131 | 142 |\n| 主轮完整请求输入 tokens | 419,577 | 283,524 |\n| 主轮完整请求输出 tokens | 24,944 | 25,959 |\n| 主轮估算费用（元） | 1.038706 | 0.774720 |\n| 主轮平均端到端耗时（秒） | 18.23 | 20.85 |\n| 重复子集验收 | 4/8 | 8/8 |\n| 重复估算费用（元） | 0.400028 | 0.300536 |\n| Context 同题消融 | 3/4 | 4/4 |\n| Context 完整请求输入 tokens | 87,799 | 59,440 |\n| Recovery 同题消融 | 0/4 | 4/4 |\n\n正式运行合计 72 次，保守估算费用 2.822366 元。\n<!-- audited-v201:end -->",
+  "raw_file_sha256": {
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/configuration.json": "b4d288bd8863cc97616a3a4bc7f393bc5ec857ddceb08d347961b88c2cf9c74b",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_00_B0.json": "77f7c666f6708fcf28c60dba0bc8d20adf99ebc1586cfa907566e01e5a7aa539",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_00_B0.trace.json": "7dbba36b7251fe4676a8b4cba458c59423f22f5b425af7b127d82baf53854122",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_00_H.json": "41adbeb474c4c740662d58d6ff3412cbc5fef77adf4067f7f7dee4ea896a61f8",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_00_H.trace.json": "bc4c3f94ba9cd736b568b976ef43a70e201bb598ceb3b5a6c62f8f521d841df2",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_02_B0.json": "559b6e5f9de777c917bc54f29e23e2806a151a1ffbf0af986ed9a1cb778be5c8",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_02_B0.trace.json": "7228541b7e2ba1eff5159e802b1392116a6dfbd518e09ea34e96d73044e35d41",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_02_H.json": "7087c390092ae570bc15ec46a6a4579a734a668450bca2818b1989fd0bf43631",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_02_H.trace.json": "0b994edd159f19bd04a0cd8189e0f1df0be4436c330601d1ac4eeaf0c491180b",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_03_B0.json": "05612d79e0e2559843281630975bdab6655793198e7a2310e98203413148450c",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_03_B0.trace.json": "8bc0438f8fdf622c5c0b9d23a24a0d042d6bee6f2bf59565430f542444ca8e44",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_03_H.json": "2b256e5a2d38626ff883c3642848233af4e443ce3da065082d4cc78f08b67fbf",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_03_H.trace.json": "c8d6df8a6549f6bd33236bac55113b4025a646a88406ff325432bf2115bf1e89",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_05_B0.json": "33ad6f5deddb15f529f042dba79797f8d09b15603aff3a94689f5200e1550704",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_05_B0.trace.json": "f53824de4a9439436e6552128bc79c967edf056070c2bb7c69fd0fb549e4e0fa",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_05_H.json": "8f434bbc311e89042ecefa195d8cbeff6a52f019e6bdb28ad0554b8b181c8549",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_05_H.trace.json": "13835c0413b0c50cca6f0d226e2f1577862bbf68244d3f231ae90a7b40b7396c",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_06_B0.json": "c55026d87c51f9e743ff1b6e75c620f9f8626f33bcfb0a2492f872611a2b8718",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_06_B0.trace.json": "238ff17a1cdf28da9e5a1b036dd7b4ee37391b614270f6911630172dde977412",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_06_H.json": "57f215ce5be9c0a8715925af7e93ae8bc328c947f9a337976a257e5ea18ebd53",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_06_H.trace.json": "1bd7b424675cc9464c224e1bc7212edaa6af83c0d5d684b8e9420356af0c6192",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_07_B0.json": "55fffb0f689ba7f420185de34a60c0549c39b79e7263f28bd8b6f3c5678e1803",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_07_B0.trace.json": "5aa0938f64eca88cace311bc73451ef2c121e8f79eec1a71a56fe34c81c3dcc0",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_07_H.json": "cfad1d270fcb3927d7a665cf6c2d74e5b58e9d8e572ea124b0fac7b2b9df45a8",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_07_H.trace.json": "a3a2d6a582a92e3d57fbae4b80a62b1396ca8a56223363ed43f5562630425e01",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_08_B0.json": "8f8f58c925d2101d341d792c2a1db1d9da166962b828e1b43daad980cd440f50",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_08_B0.trace.json": "0b5207fed4e2e718f811d50db27b5d28b4ea08c4268dc0c4da2234c86bedfa80",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_08_H.json": "a01099c61b22868a39d888aaf9c5cdbcc81dc5c6ae67b88c7d9619d250b46a7a",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_08_H.trace.json": "65905d703f7c284c7a744e11c8b31e538c99d890ff2019baad4012463a343273",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_09_B0.json": "c9d280aff27e668305e924184b056dabfa3783604058f6e88f5d108ce8e60012",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_09_B0.trace.json": "fcfb8850eb51ef2902dd62fc75491c4cfc267465e7e677e495fc97aa1d7e2713",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_09_H.json": "5107e360f8d2d2da9053dff7618c09d88352cc9949625a22dc631e98377f2bd7",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/context_09_H.trace.json": "d788f9416124925f8f1911b56320cf1ae52f906b57fda6e5d7275be89b081a41",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_01_B0.json": "5aef24df71415e1500404bfbecfd5093b705fed0dee3a9e9c80154c3d6148645",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_01_B0.trace.json": "5b54a8d719350eda31a3c775970efa2977c36b36c9076e848c18fa965b3e7e28",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_01_H.json": "2066d72716f1db91d62c428a9e1c6859a800b3ae25bd9dd07f3face96ec8b451",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_01_H.trace.json": "9415221590a66e30b76359a4f33b6b8d30905c67522fb8696c29c95299a0c836",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_02_B0.json": "31916b361f4966be1bba20a4baaf6589bb73e4fb60ef524143055570342e1153",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_02_B0.trace.json": "750319836195b9ca83b8b3dd5b3eb3a757d02e19b5f4af65cc79823654d83006",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_02_H.json": "aa22280d18745e0ecc694aeb5c1634d6cd755547adfacf26f8c060af5da12dae",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_02_H.trace.json": "8eb7052c8313b1d7bb2e782dd7b3f609dfa96d33058fdc6f52dc9547a8dc7c70",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_03_B0.json": "afc78e4e88aebf69999050482302ccb9ec78bf174110648a8ada35494a4d7bf3",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_03_B0.trace.json": "69030e3fab953955fa76f133d437400d2c6fd84c6ca182d05a9e3ed708dcae82",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_03_H.json": "e21f964dbcfdcb93ff8aeb68a791e0bd327a9372f1ea7c89a116ee22440b9eb6",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_03_H.trace.json": "8aa73911ae199cae6f30a714560ee6a23163ec7682c107e6998face8cce61ffb",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_04_B0.json": "f26355270e6810f5954f218c68ae2961ec1b9634c4ede16a662fa4c05a9b642c",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_04_B0.trace.json": "60920bbec59d1d9eae578c822f0f07b39f7306c0454bbdefedfcfc42506643d5",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_04_H.json": "1da74b05e0f66cd0b979e806aa5b2412012568d7695b2ce4099c85643c9f2100",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_04_H.trace.json": "9c47cde8eba2931c3a510ae8ee610e7c589188dd47870002e115d769b4217529",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_05_B0.json": "ccf69106595dd190864a6d62d41eb458233450c834efd0cf0b7e1e33f34cfbfe",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_05_B0.trace.json": "e8b91204a420dd5111df234c10fa3f73153b930509663972cd9d22319b44d64e",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_05_H.json": "036e5b3f7d140346e08c2e8e9e7919b150a2fe296a06a8fd44a0cad403bcf84a",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_05_H.trace.json": "ab189e2a50c5fcd3b0416fbbfb81c7d2f4abb7ffd716ab2e1266a86b2f2b50c1",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_06_B0.json": "cb70946cb710c1ef8bfb841f54ffd07f269b98faa938b95eaaffb2cf68bccc6d",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_06_B0.trace.json": "7b9c5c9d2aaad0761747e575d60edfe6187e18321f5c8cbf0a1c12f15b4ab0ac",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_06_H.json": "b3bfa3950a4d3d06a2dfc37e8bb9e6fd81d1ad007b6af8c9e7f270936cfb9471",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_06_H.trace.json": "4d6fb6efb40f2f8ed2315dc68b7e291a489ed8c384454695e70a9c36631bf63c",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_07_B0.json": "936ac468be5acc50930344952c2c8c2de285550f93248717603cf9e8d5b7bf17",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_07_B0.trace.json": "cf162648f2ff96c0847d185d620eb07678c189c1a3fe74cced4d185df680b13c",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_07_H.json": "eeada05bd1711e3bbfeacb712d0723974decec6505e5f46b91388875fba84ddf",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_07_H.trace.json": "ddd45b1b44164ff85e9c1251f6b511eb82bc385d74f7f5e33c5e3f93b355de78",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_09_B0.json": "fd22f7f70235248e52367d1811b7f76fcec993266aba550e536a466000ab5359",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_09_B0.trace.json": "3266527e0c3451962196effd905e543379a11c12634170f914a4c7a76bd937ef",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_09_H.json": "c7b9c4fb26283169c4df43795803be23201cdde9c8064b365ac73ed932398447",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_09_H.trace.json": "df5139413a443944b49a6a8de4a5a781fc39009e5e5a712db94e9f69bee88da5",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_10_B0.json": "240698fffac156dcbed824a99e2d556600074b62e14a343b728417fd9f66a2c5",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_10_B0.trace.json": "da767617b174b2c918ccdaeda286921d86ecd72ec19f62cd7f802a523e6feb5f",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_10_H.json": "224d50f71c1979995c270de4dae433ab48e23be110362639b4802590bc296ee1",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_10_H.trace.json": "2332b06375cf8ad40893fd49a20b8136ca9247de3385d107f9de2124477ddbea",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_11_B0.json": "421ffa2e9c004d96ddb8732b7dc71b8100d685a6abd1bc6b54a5f277bc0a48a9",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_11_B0.trace.json": "89976483f75cdd1309dd3ba87f34d47137226620e7fb8d5c3ec5a55adc72fd74",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_11_H.json": "2578a4f8e81853324cce5464876ac9262cef6cdb5e7f786304ca8182c232ccd2",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/ordinary_11_H.trace.json": "17b34b46afbacec8d9b3193f9c3c63dfaf0771a320b8ab0f5642279cb20a646b",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_01_B0.json": "fcf4d46b15db716933d031c73874417f15e919f930abc2ff1bdaa621f9858056",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_01_B0.trace.json": "9ac9bb53c3ab8f0e12dfa67b9ec9bced6afa6af09528f482d9150a6077010d30",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_01_H.json": "4a273617c9b866d4ebbde3131810c053cbe0556e83a47924cc496674d31288d9",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_01_H.trace.json": "d56c3a51d87115bd10eee9fbed64a97573a0865567aca4fd801dd546955e36bd",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_02_B0.json": "551f0a8cf0318af92d15d877d7aaf42b2b84ff3366dc1c8f35caba9e471376ea",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_02_B0.trace.json": "967ebd73d230a26502bc797963f4c1ecbae3d93592134784dcebc0caba0042a9",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_02_H.json": "44441dfb580eaffef8a222050f7c26470ab8249075a4233742071a6ea3d2e0f8",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_02_H.trace.json": "e40832fb1ec20f619bf7e07a98819eaaa4f4fd2c9a9c94bcdc5a6a4974114840",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_04_B0.json": "6648d0277d03d8639d0e84bff126383547cbfc3ddccd3b74b625a52e639c4a38",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_04_B0.trace.json": "7b70d43321a6a9efe9a2d92d6ab0f2fb3b56093df389b80a440b9e5a0b6f8b0e",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_04_H.json": "5c4ea288e36055cb0a2df193cff31c0617267759ce9c1d43a43d854d1d03570d",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_04_H.trace.json": "50f79090762648262ea1feb043cf5a09ea76ed7c89c8696f772a38d4f5df8428",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_05_B0.json": "cbdd80e12294879df0d5b7b05304238feb943300b37c021f4b284442d8874a25",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_05_B0.trace.json": "9860cdafdb1cb7cbc5ff7c2ea6e694e56d9a3e68d4d4b67e67d8accad16a326a",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_05_H.json": "6230001e69cdd5d22f8707b0d407fb3b3074c2e3211d9e17df71d82f641bdd0d",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_05_H.trace.json": "8f26abb1e99cceb501fcb616496df25f2aa1097676e79cba923231cf784d6570",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_06_B0.json": "464a3df8c2c79806e22634677da49850756f0683ba3bf56e790ddc0d1d5c91af",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_06_B0.trace.json": "06216ad3c9954c261fd646e443fc8f74c6ef3be411d6d453a2f75ca0279be6d6",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_06_H.json": "453ca4a45a41d42bd84a1c3343b445f795b509472af13b33e3972c6eb967028a",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_06_H.trace.json": "d5b1ba28ee9431bc2e73c568cbb9dba4e3f8f403ed3ff548ae8d033841cce463",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_07_B0.json": "882d756d935fca37b6c6183756786c3987b29a7b0c58988e776674c0081bea18",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_07_B0.trace.json": "e6344b9a1db006b99d408a187b1ee0fbbe306f31814da116d7a0dec703808e36",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_07_H.json": "9bdddb6f1e621db3a10ea2c8471d55e9bb4970dfee7acec31863b97e9bd648da",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/recovery_07_H.trace.json": "da7943358c9af756052436a92da08ebd31187680ab851bcf573dcdfa1c891eea",
+    "benchmarks/results/47d611f086974955b02288afd2f09c58/summary.json": "f293958899a74d18c5599447d49f4579064f36b35d4382d16d3105efcad52b5a",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/configuration.json": "1aaaccd3bb97f9ccdf64f0c2e97f07a969cd37988924d9d3b24efc9b4cdea08d",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_00_B0.json": "80204826709a73c31e1801f9372ffbd72e8ff877ceb1fc1cb6ac510961278493",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_00_B0.trace.json": "ad0a7b0e9f8f98ba27e600c56abfb035e38b443a0fb901955aba035ebb079382",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_00_H.json": "f8856e1700d934332760b822273e9041a714222366413eb95c0437a77d5a54f9",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_00_H.trace.json": "2d8f2075a16638c65134487218aec89dbee876b0e911c1412a4a168f6fb90c08",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_05_B0.json": "ab6ff461fb825e2fb05e26e9f06b1b00a8c71e8b332835ca2996f7cacd6deb73",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_05_B0.trace.json": "f251c27b9ad5cf90351855d4a2534ae254524b66b299476c9a13114db7496662",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_05_H.json": "bca2b49e50446d4a1a2a8269e2eab23a733e6982cc69f468d6a342b6bd3d1d94",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_05_H.trace.json": "02f2ccfadcb8ec313f7ffc82924515e3adb7867095f78d4288a75f3778b486cc",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_09_B0.json": "711590afe25d414f79615b00fb38d0508e3a56276b3c4369c3db9034085f5f1d",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_09_B0.trace.json": "87d90284aa40698500abb1e83d3851f66067334900057bdab5ed41431b00a99f",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_09_H.json": "5fe9647bed21da76c0b2ec21f64fea4383f921cc2f5a451d535a5db25efaeb95",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/context_09_H.trace.json": "be03b5f9ea0076f8463f5266739a1068c80e264b1d2d66ab1eb3986d5805fa40",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_01_B0.json": "a27a423d0572af2ab1a35d341a48970a80819359e54a960702e1bfc0601276ff",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_01_B0.trace.json": "76bc699a5999539d1de5253c44f18e820abb9eeff84f113f5195449e2eb09378",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_01_H.json": "7c9d8c9e1677717b98842b06eb91f0f4f29cc11bf7c6c3d148ee395a885ca21a",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_01_H.trace.json": "99410c91c3096018647ab1f36026da4ee028fc1244f28f68d008123d8c2c3ca3",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_11_B0.json": "418e356914d0541801f359cc1a63bfcae9314b027004489da65575dd2325af12",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_11_B0.trace.json": "4e33a7d604d2c6233a5a2da1119b6fe828e0687cb22a854653131feae3ad72d0",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_11_H.json": "b8ddb57e73fd1aa7a74a3e709abcce320dadf6af174b88f4934df383e34e319c",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/ordinary_11_H.trace.json": "b3aa6e895a9b31af391ccde7e84734e0f5f2e367dc60be2d6e2e994321f7c790",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_01_B0.json": "b3c97e0a92cccdc42860b075b17b2c356c9b86ecca221f32d1e00d98810d04f2",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_01_B0.trace.json": "f74920e3c04a24b187986a8bf4ff95a974f809d37091c33abbd4b6e5969f19e3",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_01_H.json": "fe5593eb3c8917401a742b86900008cad319170bc1c2dbd7220b8d54cb7b5a87",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_01_H.trace.json": "df6a7d56bc2383ff1cc045859874a266fd72420d16a6ad4716cc5b3fff99401b",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_04_B0.json": "8dc34c72c1725431a252b4e84163f389e0965c57a7edef4e38f65980ee8621dc",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_04_B0.trace.json": "f5042ca34775e9ce2e328cafb415a592cea5898fd0b1bb68ae08c5d670d36c4a",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_04_H.json": "c50ae1bf9153c545c153c6e60e13d110fb0e93a7cb9f7e76e9a50b293484c8e0",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_04_H.trace.json": "737b88627bb268acd103bd36603eb953ec33e7725a32a4e578dc1139e9e29767",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_06_B0.json": "8701ade6aeb7797aa440781b77a9ced28b3c564074ce77aa311a8343268c6dd2",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_06_B0.trace.json": "f9740e4db9ac7385791c94aa3273c75bdc740485fef5a40cf2bf8a62225c16c2",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_06_H.json": "d41f7d43cabba849cc67be1e8d3b4ece88728cf70262946384556ecbc11c80ce",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/recovery_06_H.trace.json": "a507f7b33cc36ed091225ed7c14137a33d80f5a402369912ad56cd0d333f6595",
+    "benchmarks/results/554e3078ca3e4013b456dea04cebe416/summary.json": "4a0db42ccee671c8383923639e2db624e05188b3fcdfe027b8ce93d9cf7e1028",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/configuration.json": "ad3cc679106c9e6f25a34353352523bcfd1a30b0f9d2a9df32f9f2ff4a0d1e97",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_00_no_context.json": "43d2e33d25e57e5cb9b17851ed1244df308045c5afb9b196973a579871864a6e",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_00_no_context.trace.json": "cf3ca42fd7bb45902272905bfb88096146f0df1b1e8c3ef246a4f9509b02d76a",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_05_no_context.json": "b841f8a8f58484d7f852ec4b47a653472f6414c7c0947b3a01ba518410650094",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_05_no_context.trace.json": "3bafe290ac7cee3d34109d177e45531cff24c4c104c8bf3e665450202a9aeffd",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_08_no_context.json": "c95e85186de9446fd8684b3c51416282922bd79c2ddcb1322f349c3be96f07dc",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_08_no_context.trace.json": "77d3e8262df806be41a7568110bb4b60b178b48784db6211256f6c76eb3c6746",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_09_no_context.json": "8af4c78c6b218d2531f58a04e5ea9d572cd7ba3b1fcc83fd8bcb31d3eba0d257",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/context_09_no_context.trace.json": "2cceb10b52aad12cd304fc8703e904b4d9705761dbc5a388936ca3b60daa76cb",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_01_no_recovery.json": "db3906de209cd0d7b2c0e3241ecd9d7343d0e8de4a314ed38af81199983c93ca",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_01_no_recovery.trace.json": "57cddede2bccaf11a0dcdcd071a385ea113bd209c42397a6579386335764cbe8",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_02_no_recovery.json": "bfba71e6c8be8dcb2a64a577e4a01a81478d68d25540bce14226d3829fd213b8",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_02_no_recovery.trace.json": "99043c315550821cc141e73dc3b44357f9994bc553dddd24000193e8a0819895",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_04_no_recovery.json": "c6e762b25059c025169ef89d49184362a8df7a11f076dcd2195f2299a1feb88a",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_04_no_recovery.trace.json": "1c63a7a8ad16ee433818a8de3ec87431be776cff03c0e7dbf5d6dc48a2c91834",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_05_no_recovery.json": "ac67ffabeb38f0382db773eba9e343b406886c60fd93ace5589bf989cfa78404",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/recovery_05_no_recovery.trace.json": "90d98b2bd0fec88f965f41d220c066d1bb9c716d38576eea1697e9fb32f06c82",
+    "benchmarks/results/a31bfdc69ec9450b83f655d1e04a4d5a/summary.json": "3848f0700fd95fa2ae5e0caa959c9feb0b559b05b133f884120c269256709974"
+  },
+  "scope": "Raw records, traces, preselection, summaries, published JSON, canonical metrics table, fault coverage, token-derived costs. No rescoring."
+}

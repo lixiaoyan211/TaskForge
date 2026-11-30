@@ -1,0 +1,115 @@
+{
+  "goal": "Align amount in batch0.csv and sales_amount in batch1.csv to sales, retain order_id,date,region,product_id,sales,quantity in that order, merge and deliver merged.xlsx sheet Merged.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/batch0.csv"
+      },
+      "depends_on": [],
+      "description": "read read0",
+      "step_id": "read0",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "columns": [
+          "order_id",
+          "date",
+          "region",
+          "product_id",
+          "sales",
+          "quantity"
+        ],
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "read0"
+        },
+        "rename": {
+          "amount": "sales"
+        }
+      },
+      "depends_on": [
+        "read0"
+      ],
+      "description": "transform align0",
+      "step_id": "align0",
+      "tool": "transform_data"
+    },
+    {
+      "arguments": {
+        "path": "inputs/batch1.csv"
+      },
+      "depends_on": [],
+      "description": "read read1",
+      "step_id": "read1",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "columns": [
+          "order_id",
+          "date",
+          "region",
+          "product_id",
+          "sales",
+          "quantity"
+        ],
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "read1"
+        },
+        "rename": {
+          "sales_amount": "sales"
+        }
+      },
+      "depends_on": [
+        "read1"
+      ],
+      "description": "transform align1",
+      "step_id": "align1",
+      "tool": "transform_data"
+    },
+    {
+      "arguments": {
+        "dataset_ids": [
+          {
+            "field": "dataset_id",
+            "ref": "align0"
+          },
+          {
+            "field": "dataset_id",
+            "ref": "align1"
+          }
+        ]
+      },
+      "depends_on": [
+        "align0",
+        "align1"
+      ],
+      "description": "concat merge",
+      "step_id": "merge",
+      "tool": "merge_datasets"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "merge"
+        },
+        "name": "merged.xlsx",
+        "sheet_name": "Merged"
+      },
+      "depends_on": [
+        "merge"
+      ],
+      "description": "Deliver merged.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "merged.xlsx"
+    ]
+  }
+}

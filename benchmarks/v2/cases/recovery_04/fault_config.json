@@ -1,0 +1,11 @@
+{
+  "argument_match": {
+    "name": "metrics.xlsx"
+  },
+  "fault_id": "2.0.1:recovery_04",
+  "fault_phase": "after_commit",
+  "runner_action": null,
+  "target_step_id": "excel",
+  "target_tool": "write_excel",
+  "trigger_once": true
+}

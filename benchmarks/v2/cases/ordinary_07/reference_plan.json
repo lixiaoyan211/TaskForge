@@ -1,0 +1,118 @@
+{
+  "goal": "From sales.xlsx Data, group by region: sales sum sales_total, order_id count orders, sales mean sales_mean rounded to 2 decimals, quantity sum units. Deliver metrics.xlsx sheet Summary and metrics.md titled Sales metrics with Scope, Results, Quality sections and the numeric table.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/sales.xlsx",
+        "sheet_name": "Data"
+      },
+      "depends_on": [],
+      "description": "read read",
+      "step_id": "read",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "read"
+        },
+        "group_by": [
+          "region"
+        ],
+        "metrics": [
+          {
+            "column": "sales",
+            "operation": "sum",
+            "output": "sales_total"
+          },
+          {
+            "column": "order_id",
+            "operation": "count",
+            "output": "orders"
+          },
+          {
+            "column": "sales",
+            "operation": "mean",
+            "output": "sales_mean"
+          },
+          {
+            "column": "quantity",
+            "operation": "sum",
+            "output": "units"
+          }
+        ]
+      },
+      "depends_on": [
+        "read"
+      ],
+      "description": "group aggregate",
+      "step_id": "aggregate",
+      "tool": "aggregate_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "aggregate"
+        },
+        "round_decimals": {
+          "sales_mean": 2
+        }
+      },
+      "depends_on": [
+        "aggregate"
+      ],
+      "description": "transform rounded",
+      "step_id": "rounded",
+      "tool": "transform_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "rounded"
+        },
+        "name": "metrics.xlsx",
+        "sheet_name": "Summary"
+      },
+      "depends_on": [
+        "rounded"
+      ],
+      "description": "Deliver metrics.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "rounded"
+        },
+        "decimal_places": {
+          "sales_mean": 2
+        },
+        "name": "metrics.md",
+        "notes": "Source: sales.xlsx, all rows included.",
+        "sections": [
+          "Scope",
+          "Results",
+          "Quality"
+        ],
+        "title": "Sales metrics"
+      },
+      "depends_on": [
+        "rounded"
+      ],
+      "description": "Deliver metrics.md",
+      "step_id": "report",
+      "tool": "write_markdown"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "metrics.xlsx",
+      "metrics.md"
+    ]
+  }
+}

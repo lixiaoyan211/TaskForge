@@ -1,0 +1,9 @@
+{
+  "files": {
+    "inputs/sales.xlsx": "201b97898ee7d73afce896b51e9ae3569c5f0419567db19f6643a7fcbc2156b2",
+    "oracle.json": "0c8478b576ef3f58b13d860d69c12fde3ab523fb60be36a0ef91974a4d3e1b03",
+    "reference_plan.json": "6577152c30b4f81c9749c536578ea09d2a4001244fad548e5ec8ec9ab7e8139e",
+    "task.json": "79ee9d16e5303d9d61f1f5ed12a6167ad9dd739813e9cf48ab64a6c4cbe2f008"
+  },
+  "version": "2.0.1"
+}

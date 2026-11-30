@@ -1,0 +1,100 @@
+{
+  "goal": "Use approved_policy.md to select dates and regions from sales.csv. Keep order_id,date,region,sales sorted by order_id, deliver q1_sales.xlsx sheet Q1. Read archive_2025.md as obsolete background only.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/approved_policy.md"
+      },
+      "depends_on": [],
+      "description": "Read reference approved_policy.md",
+      "step_id": "document0",
+      "tool": "read_markdown"
+    },
+    {
+      "arguments": {
+        "path": "inputs/archive_2025.md"
+      },
+      "depends_on": [
+        "document0"
+      ],
+      "description": "Read reference archive_2025.md",
+      "step_id": "document1",
+      "tool": "read_markdown"
+    },
+    {
+      "arguments": {
+        "path": "inputs/sales.csv"
+      },
+      "depends_on": [
+        "document1"
+      ],
+      "description": "read read",
+      "step_id": "read",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "columns": [
+          "order_id",
+          "date",
+          "region",
+          "sales"
+        ],
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "read"
+        },
+        "filters": [
+          {
+            "column": "date",
+            "op": "ge",
+            "value": "2026-01-01"
+          },
+          {
+            "column": "date",
+            "op": "lt",
+            "value": "2026-04-01"
+          },
+          {
+            "column": "region",
+            "op": "in",
+            "value": [
+              "East",
+              "West"
+            ]
+          }
+        ],
+        "sort_by": [
+          "order_id"
+        ]
+      },
+      "depends_on": [
+        "read"
+      ],
+      "description": "transform selected",
+      "step_id": "selected",
+      "tool": "transform_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "selected"
+        },
+        "name": "q1_sales.xlsx",
+        "sheet_name": "Q1"
+      },
+      "depends_on": [
+        "selected"
+      ],
+      "description": "Deliver q1_sales.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "q1_sales.xlsx"
+    ]
+  }
+}

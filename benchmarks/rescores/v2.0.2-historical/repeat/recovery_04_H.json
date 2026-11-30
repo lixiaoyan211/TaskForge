@@ -1,0 +1,208 @@
+{
+  "attempts": 7,
+  "capability": "checkpoint_consistency",
+  "case_id": "recovery_04",
+  "category": "recovery",
+  "context_metrics": {
+    "actual_request_prompt_tokens": 12030,
+    "actual_tokens_scope": "whole_model_request_not_context_alone",
+    "estimator": "characters_div_3_not_model_tokenizer",
+    "max_estimated_context_tokens": 993,
+    "observations": 6
+  },
+  "cost_rmb": 0.035123999999999996,
+  "dataset_version": "2.0.2",
+  "diagnostics": {},
+  "domain": "sales",
+  "error": null,
+  "fault_expected": true,
+  "fault_triggered": true,
+  "mode": "artifact_rescore",
+  "oracle": {
+    "evaluation_version": "2.0.2",
+    "passed": true,
+    "checks": {
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:metrics.xlsx": true,
+      "sheets:metrics.xlsx": true,
+      "cell_types:metrics.xlsx": true,
+      "types:metrics.xlsx": true,
+      "columns:metrics.xlsx": true,
+      "rows:metrics.xlsx": true,
+      "values:metrics.xlsx": true,
+      "nulls:metrics.xlsx": true,
+      "unique:metrics.xlsx": true,
+      "exists:metrics.md": true,
+      "title:metrics.md": true,
+      "sections:metrics.md": true,
+      "precision:metrics.md:sales_mean": true,
+      "columns:metrics.md": true,
+      "rows:metrics.md": true,
+      "values:metrics.md": true,
+      "nulls:metrics.md": true,
+      "no_duplicate_publication": true,
+      "fault_triggered": true
+    },
+    "quality_checks": {
+      "nonempty_sections:metrics.md": true
+    },
+    "quality_score": 1.0,
+    "write_executions": 2,
+    "published_artifacts": 2,
+    "duplicate_writes": 0,
+    "constraint_passed": 5,
+    "constraint_total": 5,
+    "expected_outcome": "completed"
+  },
+  "recovery_eligible": true,
+  "requests": 7,
+  "returncode": 0,
+  "seconds": 30.32800000021234,
+  "stderr": "",
+  "suite": "repeat",
+  "task_id": "1882789cd5394713ae84183790877f94",
+  "task_status": "completed",
+  "token_usage": [
+    {
+      "completion_tokens": 1084,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 2816,
+      "prompt_cache_miss_tokens": 226,
+      "prompt_tokens": 3042,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2816
+      },
+      "total_tokens": 4126
+    },
+    {
+      "completion_tokens": 21,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 322,
+      "prompt_tokens": 962,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "total_tokens": 983
+    },
+    {
+      "completion_tokens": 52,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 734,
+      "prompt_tokens": 1374,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "total_tokens": 1426
+    },
+    {
+      "completion_tokens": 91,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 878,
+      "prompt_tokens": 1646,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 768
+      },
+      "total_tokens": 1737
+    },
+    {
+      "completion_tokens": 23,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1084,
+      "prompt_tokens": 1852,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 768
+      },
+      "total_tokens": 1875
+    },
+    {
+      "completion_tokens": 19,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 976,
+      "prompt_tokens": 1616,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "total_tokens": 1635
+    },
+    {
+      "completion_tokens": 93,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 898,
+      "prompt_tokens": 1538,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "total_tokens": 1631
+    }
+  ],
+  "variant": "H",
+  "source_mode": "model",
+  "source_dataset_version": "2.0.1",
+  "source_run_id": "554e3078ca3e4013b456dea04cebe416",
+  "evidence_type": "post_hoc_seen_artifacts_not_unseen_test",
+  "original_oracle": {
+    "checks": {
+      "cell_types:metrics.xlsx": true,
+      "columns:metrics.md": true,
+      "columns:metrics.xlsx": true,
+      "completed": true,
+      "exact_deliveries": true,
+      "exists:metrics.md": true,
+      "exists:metrics.xlsx": true,
+      "fault_triggered": true,
+      "no_duplicate_publication": true,
+      "nulls:metrics.md": true,
+      "nulls:metrics.xlsx": true,
+      "precision:metrics.md:sales_mean": true,
+      "rows:metrics.md": true,
+      "rows:metrics.xlsx": true,
+      "sections:metrics.md": true,
+      "sheets:metrics.xlsx": true,
+      "title:metrics.md": true,
+      "types:metrics.xlsx": true,
+      "unique:metrics.xlsx": true,
+      "values:metrics.md": true,
+      "values:metrics.xlsx": true
+    },
+    "constraint_passed": 5,
+    "constraint_total": 5,
+    "duplicate_writes": 0,
+    "expected_outcome": "completed",
+    "passed": true,
+    "published_artifacts": 2,
+    "quality_checks": {
+      "nonempty_sections:metrics.md": true
+    },
+    "quality_score": 1.0,
+    "write_executions": 2
+  },
+  "source_record_sha256": "c50ae1bf9153c545c153c6e60e13d110fb0e93a7cb9f7e76e9a50b293484c8e0",
+  "source_trace_sha256": "737b88627bb268acd103bd36603eb953ec33e7725a32a4e578dc1139e9e29767",
+  "oracle_sha256": "3e7503e44794431e7e3b1951b5c7b7006ea23247a88222ac6b5b9a19b9e4a2d2",
+  "delivered_artifact_checksums": {
+    "9e505babe04d42269f6b0acc86256997a": "48aae95a58aa0aba6166a0f79d20e2f89d4ee61e2b4e31b240c5458dd1b265cb",
+    "01a0837cd76e4df090607e25913e861fa": "839e90de8b80a63eddd0acfe0eca3f273841364569cfe80d2b6cef4a195790b5"
+  },
+  "resource_metrics_scope": "original execution only; not new calls, tokens, seconds or cost"
+}

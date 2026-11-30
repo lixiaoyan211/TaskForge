@@ -1,0 +1,184 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.2",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "region",
+        "category",
+        "sales_total",
+        "orders"
+      ],
+      "date_columns": [],
+      "date_storage_types": {},
+      "decimal_places": {},
+      "name": "regional_report.xlsx",
+      "row_count": 2,
+      "rows": [
+        {
+          "category": "hardware",
+          "orders": 258,
+          "region": "East",
+          "sales_total": 66864
+        },
+        {
+          "category": "office",
+          "orders": 258,
+          "region": "West",
+          "sales_total": 66284.5
+        }
+      ],
+      "sections": [],
+      "sheet": "Q1",
+      "source": "rounded",
+      "title": "",
+      "types": {
+        "category": "string",
+        "orders": "number",
+        "region": "string",
+        "sales_total": "number"
+      },
+      "unique_by": []
+    },
+    {
+      "allow_nulls": false,
+      "columns": [
+        "region",
+        "category",
+        "sales_total",
+        "orders"
+      ],
+      "date_columns": [],
+      "date_storage_types": {},
+      "decimal_places": {
+        "sales_total": 2
+      },
+      "name": "regional_report.md",
+      "row_count": 2,
+      "rows": [
+        {
+          "category": "hardware",
+          "orders": 258,
+          "region": "East",
+          "sales_total": 66864
+        },
+        {
+          "category": "office",
+          "orders": 258,
+          "region": "West",
+          "sales_total": 66284.5
+        }
+      ],
+      "sections": [
+        "范围",
+        "结果",
+        "数据质量"
+      ],
+      "sheet": null,
+      "source": "rounded",
+      "title": "一季度销售分析",
+      "types": {
+        "category": "string",
+        "orders": "number",
+        "region": "string",
+        "sales_total": "number"
+      },
+      "unique_by": []
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "sales.csv"
+      },
+      "id": "read_sales",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "path": "products.xlsx",
+        "sheet_name": "Data"
+      },
+      "id": "read_products",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "how": "inner",
+        "left": "read_sales",
+        "on": [
+          "product_id"
+        ],
+        "right": "read_products"
+      },
+      "id": "joined",
+      "kind": "join"
+    },
+    {
+      "args": {
+        "filters": [
+          {
+            "column": "date",
+            "op": "ge",
+            "value": "2026-01-01"
+          },
+          {
+            "column": "date",
+            "op": "lt",
+            "value": "2026-04-01"
+          },
+          {
+            "column": "region",
+            "op": "in",
+            "value": [
+              "East",
+              "West"
+            ]
+          }
+        ],
+        "source": "joined"
+      },
+      "id": "quarter",
+      "kind": "transform"
+    },
+    {
+      "args": {
+        "group_by": [
+          "region",
+          "category"
+        ],
+        "metrics": [
+          {
+            "column": "sales",
+            "operation": "sum",
+            "output": "sales_total"
+          },
+          {
+            "column": "order_id",
+            "operation": "count",
+            "output": "orders"
+          }
+        ],
+        "source": "quarter"
+      },
+      "id": "aggregate",
+      "kind": "group"
+    },
+    {
+      "args": {
+        "round_decimals": {
+          "sales_total": 2
+        },
+        "source": "aggregate"
+      },
+      "id": "rounded",
+      "kind": "transform"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": null,
+  "task_id": "context_09"
+}

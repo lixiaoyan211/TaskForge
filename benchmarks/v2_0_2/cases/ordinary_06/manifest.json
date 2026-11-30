@@ -1,0 +1,9 @@
+{
+  "files": {
+    "inputs/sales.csv": "cba8148ae793c4a7b7f78cb6a2090b4d2a2f23fcff76ba46dd0e3a208d3aa4f0",
+    "oracle.json": "a080f6531c1167f723235a2113d21e93ef1571f3b3b798b66c9ee9d4b4d1a1f9",
+    "reference_plan.json": "1a78f2f84c184f35379ff65887bcda3d2e35b98bb3c672cad743b05a4b3d2b9d",
+    "task.json": "7baaa25000c7f1e4295bc1cba9209f083685d994ed511a7ce6b8da228d59c69e"
+  },
+  "version": "2.0.2"
+}

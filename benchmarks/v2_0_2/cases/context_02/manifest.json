@@ -1,0 +1,14 @@
+{
+  "files": {
+    "inputs/approved_policy.md": "5a098590a2687809a73aeb6ed07a21e8b50c393002e4ccffb91704c7baa5c7e7",
+    "inputs/archive_2025.md": "65f9414aa1ce478b14ca582a1462643f1f66a36b5cc220434fdd7a379736d77a",
+    "inputs/format_guide.md": "9a46cdfc45c9c6d9011a1036e91fb49705d728604668ea198b017aa51d25bffd",
+    "inputs/products.xlsx": "32d149e93bda064865cdb7e986491cfede0d8109e15e4c72aab788c729cbea52",
+    "inputs/review_notes.md": "b2cdc583e8663035377d26407b66418a2f084cf370718f41203ea3e663e6f2ad",
+    "inputs/stock.csv": "70b1a8612f3e8566f3c97148277dce0607bcea914932ed01e4fe996a494ec2f8",
+    "oracle.json": "79cecfb1fe22b81ba85d0fdb9955bb5d1fadd8c1a673387746fa82df62aaea9d",
+    "reference_plan.json": "21c5a2b6bd241bda04294fec86614bab2b573da84988711f53febf2e83c20496",
+    "task.json": "19716a403bed73dddaff6053759b2b5d3bb093a9fc48c99e08507efe839f09a2"
+  },
+  "version": "2.0.2"
+}

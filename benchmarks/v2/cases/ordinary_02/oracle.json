@@ -1,0 +1,122 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.1",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "group",
+        "samples",
+        "mean_result",
+        "max_temperature"
+      ],
+      "decimal_places": {},
+      "name": "experiments.xlsx",
+      "row_count": 3,
+      "rows": [
+        {
+          "group": "A",
+          "max_temperature": 24.8,
+          "mean_result": 3.65,
+          "samples": 7
+        },
+        {
+          "group": "B",
+          "max_temperature": 24.2,
+          "mean_result": 3.0,
+          "samples": 7
+        },
+        {
+          "group": "control",
+          "max_temperature": 24.5,
+          "mean_result": 4.2,
+          "samples": 7
+        }
+      ],
+      "sections": [],
+      "sheet": "Statistics",
+      "source": "rounded",
+      "title": "",
+      "types": {
+        "group": "string",
+        "max_temperature": "number",
+        "mean_result": "number",
+        "samples": "number"
+      },
+      "unique_by": [
+        "group"
+      ]
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "experiments.xlsx",
+        "sheet_name": "Measurements"
+      },
+      "id": "read_measurements",
+      "kind": "read"
+    },
+    {
+      "args": {
+        "filters": [
+          {
+            "column": "result",
+            "op": "not_null",
+            "value": null
+          },
+          {
+            "column": "result",
+            "op": "ge",
+            "value": 0
+          }
+        ],
+        "source": "read_measurements"
+      },
+      "id": "valid",
+      "kind": "transform"
+    },
+    {
+      "args": {
+        "group_by": [
+          "group"
+        ],
+        "metrics": [
+          {
+            "column": "result",
+            "operation": "count",
+            "output": "samples"
+          },
+          {
+            "column": "result",
+            "operation": "mean",
+            "output": "mean_result"
+          },
+          {
+            "column": "temperature",
+            "operation": "max",
+            "output": "max_temperature"
+          }
+        ],
+        "source": "valid"
+      },
+      "id": "aggregate",
+      "kind": "group"
+    },
+    {
+      "args": {
+        "round_decimals": {
+          "mean_result": 3
+        },
+        "source": "aggregate"
+      },
+      "id": "rounded",
+      "kind": "transform"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": null,
+  "task_id": "ordinary_02"
+}

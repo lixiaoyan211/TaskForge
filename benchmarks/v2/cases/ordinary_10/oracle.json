@@ -1,0 +1,95 @@
+{
+  "absolute_tolerance": 1e-06,
+  "dataset_version": "2.0.1",
+  "exact_deliveries": true,
+  "expected_outcome": "completed",
+  "outputs": [
+    {
+      "allow_nulls": false,
+      "columns": [
+        "project_id",
+        "owner",
+        "deadline"
+      ],
+      "decimal_places": {},
+      "name": "active_projects.md",
+      "row_count": 6,
+      "rows": [
+        {
+          "deadline": "2026-01-10",
+          "owner": "Chen",
+          "project_id": "PR000"
+        },
+        {
+          "deadline": "2026-01-19",
+          "owner": "Zhou",
+          "project_id": "PR003"
+        },
+        {
+          "deadline": "2026-01-28",
+          "owner": "Wang",
+          "project_id": "PR006"
+        },
+        {
+          "deadline": "2026-02-06",
+          "owner": "Lin",
+          "project_id": "PR009"
+        },
+        {
+          "deadline": "2026-02-15",
+          "owner": "Chen",
+          "project_id": "PR012"
+        },
+        {
+          "deadline": "2026-02-24",
+          "owner": "Zhou",
+          "project_id": "PR015"
+        }
+      ],
+      "sections": [
+        "Results"
+      ],
+      "sheet": null,
+      "source": "active",
+      "title": "Active projects",
+      "types": {
+        "deadline": "string",
+        "owner": "string",
+        "project_id": "string"
+      },
+      "unique_by": []
+    }
+  ],
+  "recipe": [
+    {
+      "args": {
+        "path": "projects.md",
+        "section": "Projects"
+      },
+      "id": "extract",
+      "kind": "extract"
+    },
+    {
+      "args": {
+        "columns": [
+          "project_id",
+          "owner",
+          "deadline"
+        ],
+        "filters": [
+          {
+            "column": "status",
+            "op": "eq",
+            "value": "active"
+          }
+        ],
+        "source": "extract"
+      },
+      "id": "active",
+      "kind": "transform"
+    }
+  ],
+  "relative_tolerance": 1e-07,
+  "runner_action": null,
+  "task_id": "ordinary_10"
+}

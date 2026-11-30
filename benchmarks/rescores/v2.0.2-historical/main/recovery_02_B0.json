@@ -1,0 +1,117 @@
+{
+  "attempts": 2,
+  "capability": "worker_interruption",
+  "case_id": "recovery_02",
+  "category": "recovery",
+  "context_metrics": {
+    "actual_request_prompt_tokens": 6006,
+    "actual_tokens_scope": "whole_model_request_not_context_alone",
+    "estimator": "characters_div_3_not_model_tokenizer",
+    "max_estimated_context_tokens": 1100,
+    "observations": 2
+  },
+  "cost_rmb": 0.016108,
+  "dataset_version": "2.0.2",
+  "diagnostics": {},
+  "domain": "employee",
+  "error": null,
+  "fault_expected": true,
+  "fault_triggered": true,
+  "mode": "artifact_rescore",
+  "oracle": {
+    "evaluation_version": "2.0.2",
+    "passed": false,
+    "checks": {
+      "completed": false,
+      "exact_deliveries": false,
+      "exists:employees_clean.xlsx": false,
+      "no_duplicate_publication": true,
+      "fault_triggered": true
+    },
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 0,
+    "published_artifacts": 0,
+    "duplicate_writes": 0,
+    "constraint_passed": 0,
+    "constraint_total": 1,
+    "expected_outcome": "completed"
+  },
+  "recovery_eligible": true,
+  "requests": 3,
+  "returncode": 86,
+  "seconds": 13.594000000040978,
+  "stderr": "",
+  "suite": "main",
+  "task_id": "6256c2dee5f3487e92f2e4f52fce10fa",
+  "task_status": "interrupted",
+  "token_usage": [
+    {
+      "completion_tokens": 461,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 2816,
+      "prompt_cache_miss_tokens": 187,
+      "prompt_tokens": 3003,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2816
+      },
+      "total_tokens": 3464
+    },
+    {
+      "completion_tokens": 13,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 235,
+      "prompt_tokens": 1259,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 1024
+      },
+      "total_tokens": 1272
+    },
+    {
+      "completion_tokens": 38,
+      "completion_tokens_details": null,
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 592,
+      "prompt_tokens": 1744,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 1152
+      },
+      "total_tokens": 1782
+    }
+  ],
+  "variant": "B0",
+  "source_mode": "model",
+  "source_dataset_version": "2.0.1",
+  "source_run_id": "47d611f086974955b02288afd2f09c58",
+  "evidence_type": "post_hoc_seen_artifacts_not_unseen_test",
+  "original_oracle": {
+    "checks": {
+      "completed": false,
+      "exact_deliveries": false,
+      "exists:employees_clean.xlsx": false,
+      "fault_triggered": true,
+      "no_duplicate_publication": true
+    },
+    "constraint_passed": 0,
+    "constraint_total": 1,
+    "duplicate_writes": 0,
+    "expected_outcome": "completed",
+    "passed": false,
+    "published_artifacts": 0,
+    "quality_checks": {},
+    "quality_score": null,
+    "write_executions": 0
+  },
+  "source_record_sha256": "551f0a8cf0318af92d15d877d7aaf42b2b84ff3366dc1c8f35caba9e471376ea",
+  "source_trace_sha256": "967ebd73d230a26502bc797963f4c1ecbae3d93592134784dcebc0caba0042a9",
+  "oracle_sha256": "468689af3bc2ceb39954468c7bf1ba25340ffd4b87d3f8e2f1701d3a90ea79e5",
+  "delivered_artifact_checksums": {},
+  "resource_metrics_scope": "original execution only; not new calls, tokens, seconds or cost"
+}

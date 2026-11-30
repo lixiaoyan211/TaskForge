@@ -1,0 +1,9 @@
+{
+  "argument_match": {},
+  "fault_id": "2.0.1:recovery_02",
+  "fault_phase": "during_tool",
+  "runner_action": null,
+  "target_step_id": "clean",
+  "target_tool": "clean_data",
+  "trigger_once": true
+}

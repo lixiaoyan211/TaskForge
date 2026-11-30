@@ -1,0 +1,94 @@
+{
+  "goal": "Merge the three batch CSV files, remove fully duplicate rows, and deliver merged.xlsx, sheet Merged. Preserve column order order_id,date,region,product_id,sales,quantity.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/batch0.csv"
+      },
+      "depends_on": [],
+      "description": "read read0",
+      "step_id": "read0",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "path": "inputs/batch1.csv"
+      },
+      "depends_on": [],
+      "description": "read read1",
+      "step_id": "read1",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "path": "inputs/batch2.csv"
+      },
+      "depends_on": [],
+      "description": "read read2",
+      "step_id": "read2",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "dataset_ids": [
+          {
+            "field": "dataset_id",
+            "ref": "read0"
+          },
+          {
+            "field": "dataset_id",
+            "ref": "read1"
+          },
+          {
+            "field": "dataset_id",
+            "ref": "read2"
+          }
+        ]
+      },
+      "depends_on": [
+        "read0",
+        "read1",
+        "read2"
+      ],
+      "description": "concat merge",
+      "step_id": "merge",
+      "tool": "merge_datasets"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "merge"
+        },
+        "drop_duplicates": true
+      },
+      "depends_on": [
+        "merge"
+      ],
+      "description": "clean clean",
+      "step_id": "clean",
+      "tool": "clean_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "clean"
+        },
+        "name": "merged.xlsx",
+        "sheet_name": "Merged"
+      },
+      "depends_on": [
+        "clean"
+      ],
+      "description": "Deliver merged.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "merged.xlsx"
+    ]
+  }
+}

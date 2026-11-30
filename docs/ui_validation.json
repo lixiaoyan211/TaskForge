@@ -1,0 +1,99 @@
+{
+  "recorded_at": "2026-11-28T11:46:14.813272+00:00",
+  "scope": "Gradio presentation refactor; no paid model calls",
+  "tests": {
+    "full_regression": {
+      "command": "python -m pytest -q",
+      "passed": 82,
+      "skipped": 1,
+      "seconds": 317.7,
+      "skip_reason": "Host does not grant symlink creation privilege"
+    },
+    "final_ui_regression": {
+      "command": "python -m pytest tests/test_ui.py -q",
+      "passed": 14,
+      "seconds": 62.62
+    },
+    "ruff": {
+      "command": "python -m ruff check .",
+      "passed": true
+    }
+  },
+  "native_download_validation": {
+    "test": "test_native_render_download_routes_preserve_names_and_file_checksums",
+    "passed": true,
+    "scope": "Real gr.render output, native Gradio HTTP routes, display filenames, content SHA-256"
+  },
+  "live_preview": {
+    "url": "http://127.0.0.1:7861",
+    "http_status": 200,
+    "live_artifact_routes": [
+      {
+        "name": "regional_report.xlsx",
+        "bytes": 5019,
+        "http_status": 200,
+        "checksum_match": true
+      },
+      {
+        "name": "regional_report.md",
+        "bytes": 543,
+        "http_status": 200,
+        "checksum_match": true
+      }
+    ]
+  },
+  "browser_checks": [
+    "workspace light theme",
+    "real plan/tool/context/final records",
+    "unverified requirements distinct from passed checks",
+    "history search and row navigation",
+    "reload restores selected task",
+    "1440 and 780 px layouts",
+    "real after_publish recovery actions and checkpoint metadata"
+  ],
+  "browser_limitations": [
+    "Download-event automation timed out; native route/content verification used. No claim that browser download was saved."
+  ],
+  "frozen_experiment": {
+    "descriptor": "benchmarks/freezes/v2.0.1-dev-d9179eae.json",
+    "files": 237,
+    "changed_files": [
+      "agentloop/ui.py"
+    ],
+    "unchanged_files": 236,
+    "original_archive": ".agentloop/releases/v2.0.1-experiment-frozen.zip",
+    "original_archive_matches_all_hashes": true,
+    "descriptor_modified": false
+  },
+  "unsupported_fields": [
+    "raw Prompt and before/after compression full snapshots",
+    "exact Checkpoint ID loaded for each resume",
+    "complete pre-resume state snapshots",
+    "per-file reconciliation subevents and detailed evaluator reasons absent from source records"
+  ],
+  "modified_files": [
+    "agentloop/ui.py",
+    "agentloop/presentation/controller.py",
+    "agentloop/presentation/styles.py",
+    "agentloop/presentation/views.py",
+    "agentloop/presentation/__init__.py",
+    "tests/test_ui.py",
+    "scripts/preview_ui.py",
+    "README.md",
+    "docs/implementation_status.md",
+    "docs/ui_refactor.md"
+  ],
+  "source_sha256": {
+    "agentloop/ui.py": "02038553594736084ad92d7060a49d37d8302e62ae89288dfe1eeb30b532bc58",
+    "agentloop/presentation/controller.py": "b53f2724583c4eca5e61edeeea2db38f89358bb01b353c7ae3fe0117e4e1932f",
+    "agentloop/presentation/styles.py": "b2c50df0a2841dc1ebcb17d1949e721ba3b7848696b9d8793b691b4ec645fa96",
+    "agentloop/presentation/views.py": "d1f490eb65f59d87400a90949c699c7386efa0d985c46635269a03f71cf05b9c",
+    "agentloop/presentation/__init__.py": "9adbaf88a86bb37dcc8ebf37f8f86b872ce0c3f53e30e0cc8beb311a50a6bc18",
+    "tests/test_ui.py": "a8cacfa58f3836bcf87abfe043edd3b0198571e366c09d2ddc66df619d2937f4",
+    "scripts/preview_ui.py": "8e37aff9105611535ef998d8ecc11d6331e11246cd07f4f9ed93c2111d95858f"
+  },
+  "screenshots": [
+    "docs/ui/workspace.png",
+    "docs/ui/monitor.png"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "goal": "Deduplicate orders.csv by order_id, keeping the first occurrence even when later sales differ. Preserve original columns. Deliver orders_unique.xlsx sheet Orders.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/orders.csv"
+      },
+      "depends_on": [],
+      "description": "read read",
+      "step_id": "read",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "read"
+        },
+        "drop_duplicates": true,
+        "duplicate_subset": [
+          "order_id"
+        ]
+      },
+      "depends_on": [
+        "read"
+      ],
+      "description": "clean unique",
+      "step_id": "unique",
+      "tool": "clean_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "unique"
+        },
+        "name": "orders_unique.xlsx",
+        "sheet_name": "Orders"
+      },
+      "depends_on": [
+        "unique"
+      ],
+      "description": "Deliver orders_unique.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "orders_unique.xlsx"
+    ]
+  }
+}

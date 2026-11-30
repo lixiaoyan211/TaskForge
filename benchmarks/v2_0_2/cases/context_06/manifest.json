@@ -1,0 +1,15 @@
+{
+  "files": {
+    "inputs/approved_policy.md": "bd9b2269cdd23878c7fd9ddd6660d8760693332d6262bb1132b6c65a7eca9414",
+    "inputs/archive_2025.md": "65f9414aa1ce478b14ca582a1462643f1f66a36b5cc220434fdd7a379736d77a",
+    "inputs/format_guide.md": "c1aad709c154ffb3ca49b8ade56bc1a6ac57d4d4b55f959d0ef7da1e60cc1f7d",
+    "inputs/policy.md": "af8db62e23bc5a0b7230921dbdb77d1ad1fd5e7f5bbe6d987ecdff575d559fbf",
+    "inputs/products.xlsx": "32d149e93bda064865cdb7e986491cfede0d8109e15e4c72aab788c729cbea52",
+    "inputs/review_notes.md": "756c6e6c2a2dc403711a4a5f02eec9e3d5a7b1505287ae081521cfec6a8ee7bd",
+    "inputs/sales.csv": "685497f0bc9de95e091d4aa4d2d98c78cf8f7f3a319f03930bf1b629a9852c75",
+    "oracle.json": "ab7c53c4c698875c1af1bcb3deb9a6e476dc9a235f9e67bad5a7091797de2a41",
+    "reference_plan.json": "a7fed4cb8828dfc65a20290e1a0c76b753b8049572980daa1e085ca1fc5d5227",
+    "task.json": "2ff5a83b14be02066962828592b1ccf41ac5425a1e738b9268b90e1cdbfff342"
+  },
+  "version": "2.0.2"
+}

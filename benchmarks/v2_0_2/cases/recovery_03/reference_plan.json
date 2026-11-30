@@ -1,0 +1,104 @@
+{
+  "goal": "Merge both CSV files and the Excel Data sheet, group by region and product_id, sum sales as total_sales. Deliver merged.xlsx, sheet Merged.",
+  "steps": [
+    {
+      "arguments": {
+        "path": "inputs/batch0.csv"
+      },
+      "depends_on": [],
+      "description": "read read0",
+      "step_id": "read0",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "path": "inputs/batch1.xlsx"
+      },
+      "depends_on": [],
+      "description": "read read1",
+      "step_id": "read1",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "path": "inputs/batch2.csv"
+      },
+      "depends_on": [],
+      "description": "read read2",
+      "step_id": "read2",
+      "tool": "read_table"
+    },
+    {
+      "arguments": {
+        "dataset_ids": [
+          {
+            "field": "dataset_id",
+            "ref": "read0"
+          },
+          {
+            "field": "dataset_id",
+            "ref": "read1"
+          },
+          {
+            "field": "dataset_id",
+            "ref": "read2"
+          }
+        ]
+      },
+      "depends_on": [
+        "read0",
+        "read1",
+        "read2"
+      ],
+      "description": "concat merge",
+      "step_id": "merge",
+      "tool": "merge_datasets"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "merge"
+        },
+        "group_by": [
+          "region",
+          "product_id"
+        ],
+        "metrics": [
+          {
+            "column": "sales",
+            "operation": "sum",
+            "output": "total_sales"
+          }
+        ]
+      },
+      "depends_on": [
+        "merge"
+      ],
+      "description": "group aggregate",
+      "step_id": "aggregate",
+      "tool": "aggregate_data"
+    },
+    {
+      "arguments": {
+        "dataset_id": {
+          "field": "dataset_id",
+          "ref": "aggregate"
+        },
+        "name": "merged.xlsx",
+        "sheet_name": "Merged"
+      },
+      "depends_on": [
+        "aggregate"
+      ],
+      "description": "Deliver merged.xlsx",
+      "step_id": "excel",
+      "tool": "write_excel"
+    }
+  ],
+  "verification": {
+    "required_outputs": [
+      "merged.xlsx"
+    ]
+  }
+}

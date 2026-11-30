@@ -1,0 +1,12 @@
+{
+  "files": {
+    "fault_config.json": "8723d324ff344efaba5de47d4bec456ff82553d243dcd466a62b58de68dc16d0",
+    "inputs/batch0.csv": "9718d2f0507369620ba1aae6a7a8e3e1573c15ad66f867a7bfea9882aa04d63e",
+    "inputs/batch1.xlsx": "8ca1d6731fde03d298aa3c4ee1807b2f26135db9dd7bb25940bf03b2cfd8f9fa",
+    "inputs/batch2.csv": "db77efa97a523dc39222d84630d7b14642835f17820dd92be6e89f0674019c45",
+    "oracle.json": "561ee585ce63c841c1b20c086d99796269b8c7d8227f81974778f50980c341f9",
+    "reference_plan.json": "5077c693bf5a78a8283a3ef0dec420b8b4ef312c0a6bcc4a4981b8c6430a4f96",
+    "task.json": "53d9057947f6f1273df640fc82b1b5842eb63896be31b6bcc457cb8ae8c3d2bd"
+  },
+  "version": "2.0.2"
+}

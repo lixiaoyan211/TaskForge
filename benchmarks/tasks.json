@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "tasks": [
+    {
+      "id": "ordinary_00",
+      "category": "ordinary",
+      "split": "dev",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_00/case.json"
+    },
+    {
+      "id": "ordinary_01",
+      "category": "ordinary",
+      "split": "dev",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_01/case.json"
+    },
+    {
+      "id": "ordinary_02",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": true,
+      "ablation": false,
+      "case": "cases/ordinary_02/case.json"
+    },
+    {
+      "id": "ordinary_03",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": true,
+      "ablation": false,
+      "case": "cases/ordinary_03/case.json"
+    },
+    {
+      "id": "ordinary_04",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_04/case.json"
+    },
+    {
+      "id": "ordinary_05",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_05/case.json"
+    },
+    {
+      "id": "ordinary_06",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_06/case.json"
+    },
+    {
+      "id": "ordinary_07",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_07/case.json"
+    },
+    {
+      "id": "ordinary_08",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_08/case.json"
+    },
+    {
+      "id": "ordinary_09",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_09/case.json"
+    },
+    {
+      "id": "ordinary_10",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_10/case.json"
+    },
+    {
+      "id": "ordinary_11",
+      "category": "ordinary",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/ordinary_11/case.json"
+    },
+    {
+      "id": "context_00",
+      "category": "context",
+      "split": "dev",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/context_00/case.json"
+    },
+    {
+      "id": "context_01",
+      "category": "context",
+      "split": "dev",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/context_01/case.json"
+    },
+    {
+      "id": "context_02",
+      "category": "context",
+      "split": "test",
+      "repeat": true,
+      "ablation": true,
+      "case": "cases/context_02/case.json"
+    },
+    {
+      "id": "context_03",
+      "category": "context",
+      "split": "test",
+      "repeat": true,
+      "ablation": true,
+      "case": "cases/context_03/case.json"
+    },
+    {
+      "id": "context_04",
+      "category": "context",
+      "split": "test",
+      "repeat": true,
+      "ablation": true,
+      "case": "cases/context_04/case.json"
+    },
+    {
+      "id": "context_05",
+      "category": "context",
+      "split": "test",
+      "repeat": false,
+      "ablation": true,
+      "case": "cases/context_05/case.json"
+    },
+    {
+      "id": "context_06",
+      "category": "context",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/context_06/case.json"
+    },
+    {
+      "id": "context_07",
+      "category": "context",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/context_07/case.json"
+    },
+    {
+      "id": "context_08",
+      "category": "context",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/context_08/case.json"
+    },
+    {
+      "id": "context_09",
+      "category": "context",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/context_09/case.json"
+    },
+    {
+      "id": "recovery_00",
+      "category": "recovery",
+      "split": "dev",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/recovery_00/case.json"
+    },
+    {
+      "id": "recovery_01",
+      "category": "recovery",
+      "split": "dev",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/recovery_01/case.json"
+    },
+    {
+      "id": "recovery_02",
+      "category": "recovery",
+      "split": "test",
+      "repeat": true,
+      "ablation": true,
+      "case": "cases/recovery_02/case.json"
+    },
+    {
+      "id": "recovery_03",
+      "category": "recovery",
+      "split": "test",
+      "repeat": true,
+      "ablation": true,
+      "case": "cases/recovery_03/case.json"
+    },
+    {
+      "id": "recovery_04",
+      "category": "recovery",
+      "split": "test",
+      "repeat": true,
+      "ablation": true,
+      "case": "cases/recovery_04/case.json"
+    },
+    {
+      "id": "recovery_05",
+      "category": "recovery",
+      "split": "test",
+      "repeat": false,
+      "ablation": true,
+      "case": "cases/recovery_05/case.json"
+    },
+    {
+      "id": "recovery_06",
+      "category": "recovery",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/recovery_06/case.json"
+    },
+    {
+      "id": "recovery_07",
+      "category": "recovery",
+      "split": "test",
+      "repeat": false,
+      "ablation": false,
+      "case": "cases/recovery_07/case.json"
+    }
+  ],
+  "description": "Synthetic engineering suite, not a public generalization benchmark"
+}
